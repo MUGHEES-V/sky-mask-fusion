@@ -1,0 +1,3955 @@
+{
+ "settings": {
+  "agree": 0.02,
+  "grow": 0.015,
+  "position": true,
+  "levels": 0.1,
+  "guided": 0.001,
+  "rule": true
+ },
+ "part": "train",
+ "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+ "file_bytes": 175997079,
+ "file_bytes_half": 88084505,
+ "drawn": [
+  {
+   "photo": "grey-a",
+   "seed": 1,
+   "megapixels": 15.925248,
+   "pixels_scored": 445795,
+   "mask_error": {
+    "coarse": 0.2411765605211258,
+    "fused": 0.02266627363860607
+   },
+   "picture_error": {
+    "coarse_plain": 23.677188873291016,
+    "fused_plain": 6.5308308601379395,
+    "fused_cleaned": 1.5555870532989502
+   },
+   "seconds_after_the_network": 1.9045553000178188
+  },
+  {
+   "photo": "grey-a",
+   "seed": 2,
+   "megapixels": 15.925248,
+   "pixels_scored": 339409,
+   "mask_error": {
+    "coarse": 0.21612277626991272,
+    "fused": 0.021195435896515846
+   },
+   "picture_error": {
+    "coarse_plain": 21.127925872802734,
+    "fused_plain": 6.815362453460693,
+    "fused_cleaned": 1.5103639364242554
+   },
+   "seconds_after_the_network": 1.9784448000136763
+  },
+  {
+   "photo": "house-d",
+   "seed": 1,
+   "megapixels": 24.470208,
+   "pixels_scored": 1098390,
+   "mask_error": {
+    "coarse": 0.21759554743766785,
+    "fused": 0.008177594281733036
+   },
+   "picture_error": {
+    "coarse_plain": 19.071247100830078,
+    "fused_plain": 4.39997673034668,
+    "fused_cleaned": 0.4006038010120392
+   },
+   "seconds_after_the_network": 3.1479304000386037
+  },
+  {
+   "photo": "house-d",
+   "seed": 2,
+   "megapixels": 24.470208,
+   "pixels_scored": 922024,
+   "mask_error": {
+    "coarse": 0.18604840338230133,
+    "fused": 0.016595516353845596
+   },
+   "picture_error": {
+    "coarse_plain": 16.65517234802246,
+    "fused_plain": 5.025270462036133,
+    "fused_cleaned": 0.7988317012786865
+   },
+   "seconds_after_the_network": 2.851050600002054
+  },
+  {
+   "photo": "sky-a",
+   "seed": 1,
+   "megapixels": 13.64225,
+   "pixels_scored": 462702,
+   "mask_error": {
+    "coarse": 0.21414901316165924,
+    "fused": 0.01737067475914955
+   },
+   "picture_error": {
+    "coarse_plain": 18.78330421447754,
+    "fused_plain": 6.632546901702881,
+    "fused_cleaned": 0.9382835030555725
+   },
+   "seconds_after_the_network": 1.7358336000470445
+  },
+  {
+   "photo": "sky-a",
+   "seed": 2,
+   "megapixels": 13.64225,
+   "pixels_scored": 344931,
+   "mask_error": {
+    "coarse": 0.20264825224876404,
+    "fused": 0.017125329002738
+   },
+   "picture_error": {
+    "coarse_plain": 14.070486068725586,
+    "fused_plain": 6.155806541442871,
+    "fused_cleaned": 1.0124906301498413
+   },
+   "seconds_after_the_network": 1.5746673999819905
+  }
+ ],
+ "facades": {
+  "totals": {
+   "coarse": {
+    "pictures": 100,
+    "iou": 0.8961516474230355,
+    "sky_missed": 0.054213984858500486,
+    "window_as_sky": 0.0020409596340499186,
+    "building_as_sky": 0.00366706716278912,
+    "vegetation_as_sky": 0.06361116206565548,
+    "pictures_with_windows": 98,
+    "pictures_with_visible_window_error": 1
+   },
+   "no_rule": {
+    "pictures": 100,
+    "iou": 0.8761330115192577,
+    "sky_missed": 0.053330352482403365,
+    "window_as_sky": 0.010825840847098563,
+    "building_as_sky": 0.009259921803967907,
+    "vegetation_as_sky": 0.06706293340523449,
+    "pictures_with_windows": 98,
+    "pictures_with_visible_window_error": 10
+   },
+   "fused": {
+    "pictures": 100,
+    "iou": 0.8922646238400668,
+    "sky_missed": 0.053354978302720846,
+    "window_as_sky": 0.002465019611634017,
+    "building_as_sky": 0.004626830798948366,
+    "vegetation_as_sky": 0.06666953976627703,
+    "pictures_with_windows": 98,
+    "pictures_with_visible_window_error": 1
+   }
+  },
+  "half_precision": {
+   "pixels": 10240000,
+   "pixels_on_the_other_side": 33,
+   "largest_difference": 0.0024905800819396973,
+   "median_seconds": 0.09821204998297617,
+   "median_seconds_half": 0.10776934999739751
+  },
+  "pictures": {
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_hous18.jpg": {
+    "coarse": {
+     "both": 11393,
+     "either": 12883,
+     "sky": 12835,
+     "labelled": 248500,
+     "window": 13146,
+     "window_as_sky": 0,
+     "building": 192920,
+     "building_as_sky": 48,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 11701,
+     "either": 12969,
+     "sky": 12835,
+     "labelled": 248500,
+     "window": 13146,
+     "window_as_sky": 0,
+     "building": 192920,
+     "building_as_sky": 129,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 11701,
+     "either": 12964,
+     "sky": 12835,
+     "labelled": 248500,
+     "window": 13146,
+     "window_as_sky": 0,
+     "building": 192920,
+     "building_as_sky": 129,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_boston_street_april__p1010213.jpg": {
+    "coarse": {
+     "both": 36996,
+     "either": 61399,
+     "sky": 38905,
+     "labelled": 334096,
+     "window": 13696,
+     "window_as_sky": 0,
+     "building": 64449,
+     "building_as_sky": 335,
+     "vegetation": 67615,
+     "vegetation_as_sky": 22159
+    },
+    "no_rule": {
+     "both": 36477,
+     "either": 62853,
+     "sky": 38905,
+     "labelled": 334096,
+     "window": 13696,
+     "window_as_sky": 198,
+     "building": 64449,
+     "building_as_sky": 818,
+     "vegetation": 67615,
+     "vegetation_as_sky": 22920
+    },
+    "fused": {
+     "both": 36477,
+     "either": 62337,
+     "sky": 38905,
+     "labelled": 334096,
+     "window": 13696,
+     "window_as_sky": 0,
+     "building": 64449,
+     "building_as_sky": 549,
+     "vegetation": 67615,
+     "vegetation_as_sky": 22883
+    }
+   },
+   "static_palma_outdoor_august_2005_set2__img_1579.jpg": {
+    "coarse": {
+     "both": 37262,
+     "either": 40528,
+     "sky": 37573,
+     "labelled": 341608,
+     "window": 3135,
+     "window_as_sky": 0,
+     "building": 121362,
+     "building_as_sky": 1253,
+     "vegetation": 31428,
+     "vegetation_as_sky": 1702
+    },
+    "no_rule": {
+     "both": 37089,
+     "either": 41785,
+     "sky": 37573,
+     "labelled": 341608,
+     "window": 3135,
+     "window_as_sky": 0,
+     "building": 121362,
+     "building_as_sky": 1803,
+     "vegetation": 31428,
+     "vegetation_as_sky": 2220
+    },
+    "fused": {
+     "both": 37089,
+     "either": 41173,
+     "sky": 37573,
+     "labelled": 341608,
+     "window": 3135,
+     "window_as_sky": 0,
+     "building": 121362,
+     "building_as_sky": 1508,
+     "vegetation": 31428,
+     "vegetation_as_sky": 2092
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0783.jpg": {
+    "coarse": {
+     "both": 0,
+     "either": 1903,
+     "sky": 1903,
+     "labelled": 325954,
+     "window": 1982,
+     "window_as_sky": 0,
+     "building": 229910,
+     "building_as_sky": 0,
+     "vegetation": 36310,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 0,
+     "either": 1903,
+     "sky": 1903,
+     "labelled": 325954,
+     "window": 1982,
+     "window_as_sky": 0,
+     "building": 229910,
+     "building_as_sky": 0,
+     "vegetation": 36310,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 0,
+     "either": 1903,
+     "sky": 1903,
+     "labelled": 325954,
+     "window": 1982,
+     "window_as_sky": 0,
+     "building": 229910,
+     "building_as_sky": 0,
+     "vegetation": 36310,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_par194.jpg": {
+    "coarse": {
+     "both": 13850,
+     "either": 14778,
+     "sky": 14522,
+     "labelled": 259487,
+     "window": 24282,
+     "window_as_sky": 0,
+     "building": 166416,
+     "building_as_sky": 256,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 13894,
+     "either": 14863,
+     "sky": 14522,
+     "labelled": 259487,
+     "window": 24282,
+     "window_as_sky": 0,
+     "building": 166416,
+     "building_as_sky": 341,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 13894,
+     "either": 14843,
+     "sky": 14522,
+     "labelled": 259487,
+     "window": 24282,
+     "window_as_sky": 0,
+     "building": 166416,
+     "building_as_sky": 321,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_houses_boston_2005__wo3.jpg": {
+    "coarse": {
+     "both": 12910,
+     "either": 21396,
+     "sky": 21092,
+     "labelled": 338843,
+     "window": 18642,
+     "window_as_sky": 0,
+     "building": 208885,
+     "building_as_sky": 304,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 15137,
+     "either": 21404,
+     "sky": 21092,
+     "labelled": 338843,
+     "window": 18642,
+     "window_as_sky": 0,
+     "building": 208885,
+     "building_as_sky": 312,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 15133,
+     "either": 21306,
+     "sky": 21092,
+     "labelled": 338843,
+     "window": 18642,
+     "window_as_sky": 0,
+     "building": 208885,
+     "building_as_sky": 214,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "april21_static_outdoor_davis__img_0937.jpg": {
+    "coarse": {
+     "both": 83147,
+     "either": 100664,
+     "sky": 83177,
+     "labelled": 339771,
+     "window": 7203,
+     "window_as_sky": 0,
+     "building": 36472,
+     "building_as_sky": 347,
+     "vegetation": 47791,
+     "vegetation_as_sky": 17140
+    },
+    "no_rule": {
+     "both": 83152,
+     "either": 101443,
+     "sky": 83177,
+     "labelled": 339771,
+     "window": 7203,
+     "window_as_sky": 0,
+     "building": 36472,
+     "building_as_sky": 319,
+     "vegetation": 47791,
+     "vegetation_as_sky": 17945
+    },
+    "fused": {
+     "both": 83152,
+     "either": 101440,
+     "sky": 83177,
+     "labelled": 339771,
+     "window": 7203,
+     "window_as_sky": 0,
+     "building": 36472,
+     "building_as_sky": 319,
+     "vegetation": 47791,
+     "vegetation_as_sky": 17944
+    }
+   },
+   "static_outdoor_street_city_cambridge_uk__IMG_8875.jpg": {
+    "coarse": {
+     "both": 58160,
+     "either": 59685,
+     "sky": 58751,
+     "labelled": 330096,
+     "window": 20252,
+     "window_as_sky": 0,
+     "building": 191737,
+     "building_as_sky": 787,
+     "vegetation": 10793,
+     "vegetation_as_sky": 147
+    },
+    "no_rule": {
+     "both": 58129,
+     "either": 59596,
+     "sky": 58751,
+     "labelled": 330096,
+     "window": 20252,
+     "window_as_sky": 0,
+     "building": 191737,
+     "building_as_sky": 736,
+     "vegetation": 10793,
+     "vegetation_as_sky": 109
+    },
+    "fused": {
+     "both": 58129,
+     "either": 59538,
+     "sky": 58751,
+     "labelled": 330096,
+     "window": 20252,
+     "window_as_sky": 0,
+     "building": 191737,
+     "building_as_sky": 678,
+     "vegetation": 10793,
+     "vegetation_as_sky": 109
+    }
+   },
+   "static_outdoor_urban_city_street_boston__IMG_6586.jpg": {
+    "coarse": {
+     "both": 32859,
+     "either": 33981,
+     "sky": 33309,
+     "labelled": 322898,
+     "window": 2097,
+     "window_as_sky": 0,
+     "building": 224107,
+     "building_as_sky": 672,
+     "vegetation": 40132,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 32787,
+     "either": 37733,
+     "sky": 33309,
+     "labelled": 322898,
+     "window": 2097,
+     "window_as_sky": 0,
+     "building": 224107,
+     "building_as_sky": 4419,
+     "vegetation": 40132,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 32787,
+     "either": 33878,
+     "sky": 33309,
+     "labelled": 322898,
+     "window": 2097,
+     "window_as_sky": 0,
+     "building": 224107,
+     "building_as_sky": 569,
+     "vegetation": 40132,
+     "vegetation_as_sky": 0
+    }
+   },
+   "05june05_static_street_boston__p1010825.jpg": {
+    "coarse": {
+     "both": 17933,
+     "either": 20130,
+     "sky": 19887,
+     "labelled": 316475,
+     "window": 29152,
+     "window_as_sky": 0,
+     "building": 157724,
+     "building_as_sky": 243,
+     "vegetation": 515,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 17643,
+     "either": 21138,
+     "sky": 19887,
+     "labelled": 316475,
+     "window": 29152,
+     "window_as_sky": 751,
+     "building": 157724,
+     "building_as_sky": 360,
+     "vegetation": 515,
+     "vegetation_as_sky": 15
+    },
+    "fused": {
+     "both": 17643,
+     "either": 20094,
+     "sky": 19887,
+     "labelled": 316475,
+     "window": 29152,
+     "window_as_sky": 0,
+     "building": 157724,
+     "building_as_sky": 197,
+     "vegetation": 515,
+     "vegetation_as_sky": 7
+    }
+   },
+   "static_outdoor_street_city_cambridge_uk__IMG_8821.jpg": {
+    "coarse": {
+     "both": 46996,
+     "either": 48632,
+     "sky": 48060,
+     "labelled": 297406,
+     "window": 3411,
+     "window_as_sky": 0,
+     "building": 106313,
+     "building_as_sky": 532,
+     "vegetation": 49065,
+     "vegetation_as_sky": 40
+    },
+    "no_rule": {
+     "both": 47334,
+     "either": 55497,
+     "sky": 48060,
+     "labelled": 297406,
+     "window": 3411,
+     "window_as_sky": 0,
+     "building": 106313,
+     "building_as_sky": 7276,
+     "vegetation": 49065,
+     "vegetation_as_sky": 161
+    },
+    "fused": {
+     "both": 47322,
+     "either": 51266,
+     "sky": 48060,
+     "labelled": 297406,
+     "window": 3411,
+     "window_as_sky": 0,
+     "building": 106313,
+     "building_as_sky": 3051,
+     "vegetation": 49065,
+     "vegetation_as_sky": 155
+    }
+   },
+   "static_outdoor_mallorca_spain__IMG_8456.jpg": {
+    "coarse": {
+     "both": 47170,
+     "either": 48542,
+     "sky": 47849,
+     "labelled": 339568,
+     "window": 31214,
+     "window_as_sky": 0,
+     "building": 161114,
+     "building_as_sky": 5,
+     "vegetation": 36480,
+     "vegetation_as_sky": 688
+    },
+    "no_rule": {
+     "both": 47058,
+     "either": 48710,
+     "sky": 47849,
+     "labelled": 339568,
+     "window": 31214,
+     "window_as_sky": 0,
+     "building": 161114,
+     "building_as_sky": 1,
+     "vegetation": 36480,
+     "vegetation_as_sky": 860
+    },
+    "fused": {
+     "both": 47058,
+     "either": 48699,
+     "sky": 47849,
+     "labelled": 339568,
+     "window": 31214,
+     "window_as_sky": 0,
+     "building": 161114,
+     "building_as_sky": 0,
+     "vegetation": 36480,
+     "vegetation_as_sky": 850
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0420.jpg": {
+    "coarse": {
+     "both": 61721,
+     "either": 63930,
+     "sky": 63226,
+     "labelled": 344850,
+     "window": 1104,
+     "window_as_sky": 0,
+     "building": 141340,
+     "building_as_sky": 704,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 61967,
+     "either": 64067,
+     "sky": 63226,
+     "labelled": 344850,
+     "window": 1104,
+     "window_as_sky": 0,
+     "building": 141340,
+     "building_as_sky": 821,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 61967,
+     "either": 64011,
+     "sky": 63226,
+     "labelled": 344850,
+     "window": 1104,
+     "window_as_sky": 0,
+     "building": 141340,
+     "building_as_sky": 785,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0771.jpg": {
+    "coarse": {
+     "both": 5008,
+     "either": 8866,
+     "sky": 7998,
+     "labelled": 342717,
+     "window": 11456,
+     "window_as_sky": 0,
+     "building": 150655,
+     "building_as_sky": 24,
+     "vegetation": 60203,
+     "vegetation_as_sky": 844
+    },
+    "no_rule": {
+     "both": 5171,
+     "either": 11652,
+     "sky": 7998,
+     "labelled": 342717,
+     "window": 11456,
+     "window_as_sky": 0,
+     "building": 150655,
+     "building_as_sky": 2348,
+     "vegetation": 60203,
+     "vegetation_as_sky": 1306
+    },
+    "fused": {
+     "both": 5170,
+     "either": 9356,
+     "sky": 7998,
+     "labelled": 342717,
+     "window": 11456,
+     "window_as_sky": 0,
+     "building": 150655,
+     "building_as_sky": 63,
+     "vegetation": 60203,
+     "vegetation_as_sky": 1295
+    }
+   },
+   "static_outdoor_street_city_gerona_spain__IMG_2827.jpg": {
+    "coarse": {
+     "both": 8754,
+     "either": 9411,
+     "sky": 8912,
+     "labelled": 297043,
+     "window": 7681,
+     "window_as_sky": 0,
+     "building": 186942,
+     "building_as_sky": 499,
+     "vegetation": 247,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 8792,
+     "either": 9659,
+     "sky": 8912,
+     "labelled": 297043,
+     "window": 7681,
+     "window_as_sky": 0,
+     "building": 186942,
+     "building_as_sky": 747,
+     "vegetation": 247,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 8792,
+     "either": 9639,
+     "sky": 8912,
+     "labelled": 297043,
+     "window": 7681,
+     "window_as_sky": 0,
+     "building": 186942,
+     "building_as_sky": 727,
+     "vegetation": 247,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0692.jpg": {
+    "coarse": {
+     "both": 87097,
+     "either": 88716,
+     "sky": 88382,
+     "labelled": 338701,
+     "window": 809,
+     "window_as_sky": 0,
+     "building": 158273,
+     "building_as_sky": 334,
+     "vegetation": 75983,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 87230,
+     "either": 89397,
+     "sky": 88382,
+     "labelled": 338701,
+     "window": 809,
+     "window_as_sky": 0,
+     "building": 158273,
+     "building_as_sky": 1015,
+     "vegetation": 75983,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 87230,
+     "either": 89072,
+     "sky": 88382,
+     "labelled": 338701,
+     "window": 809,
+     "window_as_sky": 0,
+     "building": 158273,
+     "building_as_sky": 690,
+     "vegetation": 75983,
+     "vegetation_as_sky": 0
+    }
+   },
+   "nov6_static_outdoor__img_0522.jpg": {
+    "coarse": {
+     "both": 4436,
+     "either": 13097,
+     "sky": 4560,
+     "labelled": 318193,
+     "window": 397,
+     "window_as_sky": 0,
+     "building": 46635,
+     "building_as_sky": 137,
+     "vegetation": 79429,
+     "vegetation_as_sky": 8400
+    },
+    "no_rule": {
+     "both": 4434,
+     "either": 13909,
+     "sky": 4560,
+     "labelled": 318193,
+     "window": 397,
+     "window_as_sky": 0,
+     "building": 46635,
+     "building_as_sky": 713,
+     "vegetation": 79429,
+     "vegetation_as_sky": 8334
+    },
+    "fused": {
+     "both": 4434,
+     "either": 13082,
+     "sky": 4560,
+     "labelled": 318193,
+     "window": 397,
+     "window_as_sky": 0,
+     "building": 46635,
+     "building_as_sky": 217,
+     "vegetation": 79429,
+     "vegetation_as_sky": 8305
+    }
+   },
+   "static_outdoor_urban_city_street_coruna_spain__IMG_7927.jpg": {
+    "coarse": {
+     "both": 7909,
+     "either": 8226,
+     "sky": 8007,
+     "labelled": 347575,
+     "window": 44552,
+     "window_as_sky": 0,
+     "building": 219884,
+     "building_as_sky": 219,
+     "vegetation": 127,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 7882,
+     "either": 8279,
+     "sky": 8007,
+     "labelled": 347575,
+     "window": 44552,
+     "window_as_sky": 3,
+     "building": 219884,
+     "building_as_sky": 269,
+     "vegetation": 127,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 7882,
+     "either": 8222,
+     "sky": 8007,
+     "labelled": 347575,
+     "window": 44552,
+     "window_as_sky": 0,
+     "building": 219884,
+     "building_as_sky": 215,
+     "vegetation": 127,
+     "vegetation_as_sky": 0
+    }
+   },
+   "boston_static_march__biblio3.jpg": {
+    "coarse": {
+     "both": 49266,
+     "either": 53635,
+     "sky": 51865,
+     "labelled": 341722,
+     "window": 1274,
+     "window_as_sky": 0,
+     "building": 226454,
+     "building_as_sky": 476,
+     "vegetation": 7530,
+     "vegetation_as_sky": 1294
+    },
+    "no_rule": {
+     "both": 49102,
+     "either": 54246,
+     "sky": 51865,
+     "labelled": 341722,
+     "window": 1274,
+     "window_as_sky": 0,
+     "building": 226454,
+     "building_as_sky": 1140,
+     "vegetation": 7530,
+     "vegetation_as_sky": 1241
+    },
+    "fused": {
+     "both": 49098,
+     "either": 53789,
+     "sky": 51865,
+     "labelled": 341722,
+     "window": 1274,
+     "window_as_sky": 0,
+     "building": 226454,
+     "building_as_sky": 683,
+     "vegetation": 7530,
+     "vegetation_as_sky": 1241
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__street_gre86.jpg": {
+    "coarse": {
+     "both": 75058,
+     "either": 78909,
+     "sky": 78504,
+     "labelled": 250185,
+     "window": 2985,
+     "window_as_sky": 0,
+     "building": 108920,
+     "building_as_sky": 405,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 75380,
+     "either": 78951,
+     "sky": 78504,
+     "labelled": 250185,
+     "window": 2985,
+     "window_as_sky": 0,
+     "building": 108920,
+     "building_as_sky": 445,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 75380,
+     "either": 78918,
+     "sky": 78504,
+     "labelled": 250185,
+     "window": 2985,
+     "window_as_sky": 0,
+     "building": 108920,
+     "building_as_sky": 414,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0487.jpg": {
+    "coarse": {
+     "both": 36236,
+     "either": 38017,
+     "sky": 36503,
+     "labelled": 342153,
+     "window": 11546,
+     "window_as_sky": 0,
+     "building": 214743,
+     "building_as_sky": 1514,
+     "vegetation": 6571,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 36185,
+     "either": 38560,
+     "sky": 36503,
+     "labelled": 342153,
+     "window": 11546,
+     "window_as_sky": 0,
+     "building": 214743,
+     "building_as_sky": 2057,
+     "vegetation": 6571,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 36185,
+     "either": 38147,
+     "sky": 36503,
+     "labelled": 342153,
+     "window": 11546,
+     "window_as_sky": 0,
+     "building": 214743,
+     "building_as_sky": 1644,
+     "vegetation": 6571,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_art1604.jpg": {
+    "coarse": {
+     "both": 99256,
+     "either": 103750,
+     "sky": 102614,
+     "labelled": 219653,
+     "window": 2569,
+     "window_as_sky": 0,
+     "building": 114470,
+     "building_as_sky": 1136,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 99262,
+     "either": 103620,
+     "sky": 102614,
+     "labelled": 219653,
+     "window": 2569,
+     "window_as_sky": 0,
+     "building": 114470,
+     "building_as_sky": 1006,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 99262,
+     "either": 103620,
+     "sky": 102614,
+     "labelled": 219653,
+     "window": 2569,
+     "window_as_sky": 0,
+     "building": 114470,
+     "building_as_sky": 1006,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_urban_city_london_uk__dsc07036.jpg": {
+    "coarse": {
+     "both": 10225,
+     "either": 11090,
+     "sky": 10274,
+     "labelled": 345364,
+     "window": 3618,
+     "window_as_sky": 0,
+     "building": 310457,
+     "building_as_sky": 816,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 10238,
+     "either": 11026,
+     "sky": 10274,
+     "labelled": 345364,
+     "window": 3618,
+     "window_as_sky": 0,
+     "building": 310457,
+     "building_as_sky": 752,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 10238,
+     "either": 11024,
+     "sky": 10274,
+     "labelled": 345364,
+     "window": 3618,
+     "window_as_sky": 0,
+     "building": 310457,
+     "building_as_sky": 750,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_art785.jpg": {
+    "coarse": {
+     "both": 32396,
+     "either": 36754,
+     "sky": 34952,
+     "labelled": 257044,
+     "window": 17234,
+     "window_as_sky": 0,
+     "building": 166525,
+     "building_as_sky": 1211,
+     "vegetation": 33634,
+     "vegetation_as_sky": 591
+    },
+    "no_rule": {
+     "both": 32448,
+     "either": 36848,
+     "sky": 34952,
+     "labelled": 257044,
+     "window": 17234,
+     "window_as_sky": 0,
+     "building": 166525,
+     "building_as_sky": 1319,
+     "vegetation": 33634,
+     "vegetation_as_sky": 577
+    },
+    "fused": {
+     "both": 32448,
+     "either": 36848,
+     "sky": 34952,
+     "labelled": 257044,
+     "window": 17234,
+     "window_as_sky": 0,
+     "building": 166525,
+     "building_as_sky": 1319,
+     "vegetation": 33634,
+     "vegetation_as_sky": 577
+    }
+   },
+   "05june05_static_street_boston__p1010927.jpg": {
+    "coarse": {
+     "both": 88043,
+     "either": 92585,
+     "sky": 88331,
+     "labelled": 343885,
+     "window": 17056,
+     "window_as_sky": 0,
+     "building": 100495,
+     "building_as_sky": 4222,
+     "vegetation": 13714,
+     "vegetation_as_sky": 32
+    },
+    "no_rule": {
+     "both": 88061,
+     "either": 92505,
+     "sky": 88331,
+     "labelled": 343885,
+     "window": 17056,
+     "window_as_sky": 0,
+     "building": 100495,
+     "building_as_sky": 4130,
+     "vegetation": 13714,
+     "vegetation_as_sky": 38
+    },
+    "fused": {
+     "both": 88061,
+     "either": 92499,
+     "sky": 88331,
+     "labelled": 343885,
+     "window": 17056,
+     "window_as_sky": 0,
+     "building": 100495,
+     "building_as_sky": 4130,
+     "vegetation": 13714,
+     "vegetation_as_sky": 38
+    }
+   },
+   "april21_static_outdoor_davis__img_0967.jpg": {
+    "coarse": {
+     "both": 18099,
+     "either": 27511,
+     "sky": 24533,
+     "labelled": 325371,
+     "window": 2016,
+     "window_as_sky": 0,
+     "building": 104356,
+     "building_as_sky": 470,
+     "vegetation": 12485,
+     "vegetation_as_sky": 2508
+    },
+    "no_rule": {
+     "both": 18134,
+     "either": 27950,
+     "sky": 24533,
+     "labelled": 325371,
+     "window": 2016,
+     "window_as_sky": 0,
+     "building": 104356,
+     "building_as_sky": 520,
+     "vegetation": 12485,
+     "vegetation_as_sky": 2891
+    },
+    "fused": {
+     "both": 18130,
+     "either": 27862,
+     "sky": 24533,
+     "labelled": 325371,
+     "window": 2016,
+     "window_as_sky": 0,
+     "building": 104356,
+     "building_as_sky": 438,
+     "vegetation": 12485,
+     "vegetation_as_sky": 2891
+    }
+   },
+   "static_barcelona_street_city_outdoor_2_2005__img_0666.jpg": {
+    "coarse": {
+     "both": 17938,
+     "either": 18444,
+     "sky": 18248,
+     "labelled": 337745,
+     "window": 9636,
+     "window_as_sky": 0,
+     "building": 164973,
+     "building_as_sky": 196,
+     "vegetation": 302,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 17916,
+     "either": 18430,
+     "sky": 18248,
+     "labelled": 337745,
+     "window": 9636,
+     "window_as_sky": 0,
+     "building": 164973,
+     "building_as_sky": 182,
+     "vegetation": 302,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 17916,
+     "either": 18430,
+     "sky": 18248,
+     "labelled": 337745,
+     "window": 9636,
+     "window_as_sky": 0,
+     "building": 164973,
+     "building_as_sky": 182,
+     "vegetation": 302,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_boston_street_april__p1010207.jpg": {
+    "coarse": {
+     "both": 47834,
+     "either": 58960,
+     "sky": 48198,
+     "labelled": 336116,
+     "window": 10995,
+     "window_as_sky": 0,
+     "building": 116502,
+     "building_as_sky": 2107,
+     "vegetation": 46568,
+     "vegetation_as_sky": 8655
+    },
+    "no_rule": {
+     "both": 47847,
+     "either": 60444,
+     "sky": 48198,
+     "labelled": 336116,
+     "window": 10995,
+     "window_as_sky": 850,
+     "building": 116502,
+     "building_as_sky": 2481,
+     "vegetation": 46568,
+     "vegetation_as_sky": 8915
+    },
+    "fused": {
+     "both": 47847,
+     "either": 59699,
+     "sky": 48198,
+     "labelled": 336116,
+     "window": 10995,
+     "window_as_sky": 123,
+     "building": 116502,
+     "building_as_sky": 2466,
+     "vegetation": 46568,
+     "vegetation_as_sky": 8912
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__tallbuilding_urban45.jpg": {
+    "coarse": {
+     "both": 35021,
+     "either": 36273,
+     "sky": 35700,
+     "labelled": 256454,
+     "window": 3837,
+     "window_as_sky": 0,
+     "building": 164763,
+     "building_as_sky": 573,
+     "vegetation": 2153,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 35003,
+     "either": 36240,
+     "sky": 35700,
+     "labelled": 256454,
+     "window": 3837,
+     "window_as_sky": 0,
+     "building": 164763,
+     "building_as_sky": 540,
+     "vegetation": 2153,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 35003,
+     "either": 36240,
+     "sky": 35700,
+     "labelled": 256454,
+     "window": 3837,
+     "window_as_sky": 0,
+     "building": 164763,
+     "building_as_sky": 540,
+     "vegetation": 2153,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__tallbuilding_archi628.jpg": {
+    "coarse": {
+     "both": 59631,
+     "either": 61026,
+     "sky": 60276,
+     "labelled": 258150,
+     "window": 18344,
+     "window_as_sky": 0,
+     "building": 179530,
+     "building_as_sky": 750,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 59540,
+     "either": 60949,
+     "sky": 60276,
+     "labelled": 258150,
+     "window": 18344,
+     "window_as_sky": 0,
+     "building": 179530,
+     "building_as_sky": 673,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 59540,
+     "either": 60949,
+     "sky": 60276,
+     "labelled": 258150,
+     "window": 18344,
+     "window_as_sky": 0,
+     "building": 179530,
+     "building_as_sky": 673,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_road_mallorca_spain__IMG_0627.jpg": {
+    "coarse": {
+     "both": 104601,
+     "either": 106985,
+     "sky": 106524,
+     "labelled": 338645,
+     "window": 4710,
+     "window_as_sky": 0,
+     "building": 119230,
+     "building_as_sky": 275,
+     "vegetation": 1839,
+     "vegetation_as_sky": 186
+    },
+    "no_rule": {
+     "both": 104445,
+     "either": 106983,
+     "sky": 106524,
+     "labelled": 338645,
+     "window": 4710,
+     "window_as_sky": 0,
+     "building": 119230,
+     "building_as_sky": 253,
+     "vegetation": 1839,
+     "vegetation_as_sky": 206
+    },
+    "fused": {
+     "both": 104445,
+     "either": 106983,
+     "sky": 106524,
+     "labelled": 338645,
+     "window": 4710,
+     "window_as_sky": 0,
+     "building": 119230,
+     "building_as_sky": 253,
+     "vegetation": 1839,
+     "vegetation_as_sky": 206
+    }
+   },
+   "static_outdoor_street_city_gerona_spain__IMG_2818.jpg": {
+    "coarse": {
+     "both": 15411,
+     "either": 26167,
+     "sky": 16356,
+     "labelled": 347853,
+     "window": 3679,
+     "window_as_sky": 0,
+     "building": 211090,
+     "building_as_sky": 422,
+     "vegetation": 65753,
+     "vegetation_as_sky": 9389
+    },
+    "no_rule": {
+     "both": 15634,
+     "either": 32636,
+     "sky": 16356,
+     "labelled": 347853,
+     "window": 3679,
+     "window_as_sky": 0,
+     "building": 211090,
+     "building_as_sky": 5630,
+     "vegetation": 65753,
+     "vegetation_as_sky": 10650
+    },
+    "fused": {
+     "both": 15634,
+     "either": 27214,
+     "sky": 16356,
+     "labelled": 347853,
+     "window": 3679,
+     "window_as_sky": 0,
+     "building": 211090,
+     "building_as_sky": 557,
+     "vegetation": 65753,
+     "vegetation_as_sky": 10301
+    }
+   },
+   "april21_static_outdoor_davis__img_0974.jpg": {
+    "coarse": {
+     "both": 13001,
+     "either": 32897,
+     "sky": 13398,
+     "labelled": 334109,
+     "window": 5686,
+     "window_as_sky": 0,
+     "building": 111919,
+     "building_as_sky": 122,
+     "vegetation": 90388,
+     "vegetation_as_sky": 19377
+    },
+    "no_rule": {
+     "both": 12983,
+     "either": 33834,
+     "sky": 13398,
+     "labelled": 334109,
+     "window": 5686,
+     "window_as_sky": 559,
+     "building": 111919,
+     "building_as_sky": 2085,
+     "vegetation": 90388,
+     "vegetation_as_sky": 17792
+    },
+    "fused": {
+     "both": 12983,
+     "either": 31530,
+     "sky": 13398,
+     "labelled": 334109,
+     "window": 5686,
+     "window_as_sky": 0,
+     "building": 111919,
+     "building_as_sky": 340,
+     "vegetation": 90388,
+     "vegetation_as_sky": 17792
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_hous52.jpg": {
+    "coarse": {
+     "both": 430,
+     "either": 526,
+     "sky": 523,
+     "labelled": 255276,
+     "window": 23771,
+     "window_as_sky": 0,
+     "building": 146643,
+     "building_as_sky": 1,
+     "vegetation": 11686,
+     "vegetation_as_sky": 2
+    },
+    "no_rule": {
+     "both": 396,
+     "either": 523,
+     "sky": 523,
+     "labelled": 255276,
+     "window": 23771,
+     "window_as_sky": 0,
+     "building": 146643,
+     "building_as_sky": 0,
+     "vegetation": 11686,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 396,
+     "either": 523,
+     "sky": 523,
+     "labelled": 255276,
+     "window": 23771,
+     "window_as_sky": 0,
+     "building": 146643,
+     "building_as_sky": 0,
+     "vegetation": 11686,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_mallorca_spain__IMG_8498.jpg": {
+    "coarse": {
+     "both": 18779,
+     "either": 20145,
+     "sky": 18869,
+     "labelled": 328532,
+     "window": 5554,
+     "window_as_sky": 0,
+     "building": 224912,
+     "building_as_sky": 340,
+     "vegetation": 19067,
+     "vegetation_as_sky": 936
+    },
+    "no_rule": {
+     "both": 18802,
+     "either": 20281,
+     "sky": 18869,
+     "labelled": 328532,
+     "window": 5554,
+     "window_as_sky": 0,
+     "building": 224912,
+     "building_as_sky": 328,
+     "vegetation": 19067,
+     "vegetation_as_sky": 1081
+    },
+    "fused": {
+     "both": 18802,
+     "either": 20263,
+     "sky": 18869,
+     "labelled": 328532,
+     "window": 5554,
+     "window_as_sky": 0,
+     "building": 224912,
+     "building_as_sky": 313,
+     "vegetation": 19067,
+     "vegetation_as_sky": 1081
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_urb362.jpg": {
+    "coarse": {
+     "both": 18627,
+     "either": 25803,
+     "sky": 20567,
+     "labelled": 259860,
+     "window": 11054,
+     "window_as_sky": 0,
+     "building": 188595,
+     "building_as_sky": 1052,
+     "vegetation": 12108,
+     "vegetation_as_sky": 4184
+    },
+    "no_rule": {
+     "both": 18185,
+     "either": 25984,
+     "sky": 20567,
+     "labelled": 259860,
+     "window": 11054,
+     "window_as_sky": 14,
+     "building": 188595,
+     "building_as_sky": 1781,
+     "vegetation": 12108,
+     "vegetation_as_sky": 3622
+    },
+    "fused": {
+     "both": 18185,
+     "either": 25353,
+     "sky": 20567,
+     "labelled": 259860,
+     "window": 11054,
+     "window_as_sky": 0,
+     "building": 188595,
+     "building_as_sky": 1164,
+     "vegetation": 12108,
+     "vegetation_as_sky": 3622
+    }
+   },
+   "static_outdoor_bay_area_submitted_alyosha_efros__123_2334.jpg": {
+    "coarse": {
+     "both": 63966,
+     "either": 82354,
+     "sky": 80395,
+     "labelled": 289497,
+     "window": 3313,
+     "window_as_sky": 0,
+     "building": 88105,
+     "building_as_sky": 79,
+     "vegetation": 117684,
+     "vegetation_as_sky": 1880
+    },
+    "no_rule": {
+     "both": 64278,
+     "either": 82834,
+     "sky": 80395,
+     "labelled": 289497,
+     "window": 3313,
+     "window_as_sky": 112,
+     "building": 88105,
+     "building_as_sky": 69,
+     "vegetation": 117684,
+     "vegetation_as_sky": 2258
+    },
+    "fused": {
+     "both": 64277,
+     "either": 82707,
+     "sky": 80395,
+     "labelled": 289497,
+     "window": 3313,
+     "window_as_sky": 0,
+     "building": 88105,
+     "building_as_sky": 57,
+     "vegetation": 117684,
+     "vegetation_as_sky": 2255
+    }
+   },
+   "static_palma_outdoor_august_2005__img_1257.jpg": {
+    "coarse": {
+     "both": 20761,
+     "either": 21791,
+     "sky": 21244,
+     "labelled": 348469,
+     "window": 3064,
+     "window_as_sky": 0,
+     "building": 148668,
+     "building_as_sky": 547,
+     "vegetation": 1495,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 20731,
+     "either": 24265,
+     "sky": 21244,
+     "labelled": 348469,
+     "window": 3064,
+     "window_as_sky": 0,
+     "building": 148668,
+     "building_as_sky": 2995,
+     "vegetation": 1495,
+     "vegetation_as_sky": 26
+    },
+    "fused": {
+     "both": 20663,
+     "either": 21913,
+     "sky": 21244,
+     "labelled": 348469,
+     "window": 3064,
+     "window_as_sky": 0,
+     "building": 148668,
+     "building_as_sky": 646,
+     "vegetation": 1495,
+     "vegetation_as_sky": 23
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0724.jpg": {
+    "coarse": {
+     "both": 65780,
+     "either": 67255,
+     "sky": 66788,
+     "labelled": 338125,
+     "window": 6830,
+     "window_as_sky": 0,
+     "building": 163526,
+     "building_as_sky": 467,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 66054,
+     "either": 74782,
+     "sky": 66788,
+     "labelled": 338125,
+     "window": 6830,
+     "window_as_sky": 0,
+     "building": 163526,
+     "building_as_sky": 7991,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 66054,
+     "either": 67996,
+     "sky": 66788,
+     "labelled": 338125,
+     "window": 6830,
+     "window_as_sky": 0,
+     "building": 163526,
+     "building_as_sky": 1208,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_barcelona_street_city_outdoor_2005__img_0331.jpg": {
+    "coarse": {
+     "both": 35813,
+     "either": 37050,
+     "sky": 36369,
+     "labelled": 332715,
+     "window": 1478,
+     "window_as_sky": 0,
+     "building": 101821,
+     "building_as_sky": 349,
+     "vegetation": 43641,
+     "vegetation_as_sky": 332
+    },
+    "no_rule": {
+     "both": 35776,
+     "either": 37611,
+     "sky": 36369,
+     "labelled": 332715,
+     "window": 1478,
+     "window_as_sky": 0,
+     "building": 101821,
+     "building_as_sky": 682,
+     "vegetation": 43641,
+     "vegetation_as_sky": 560
+    },
+    "fused": {
+     "both": 35776,
+     "either": 37535,
+     "sky": 36369,
+     "labelled": 332715,
+     "window": 1478,
+     "window_as_sky": 0,
+     "building": 101821,
+     "building_as_sky": 633,
+     "vegetation": 43641,
+     "vegetation_as_sky": 533
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0797.jpg": {
+    "coarse": {
+     "both": 28015,
+     "either": 29689,
+     "sky": 29240,
+     "labelled": 328799,
+     "window": 5269,
+     "window_as_sky": 0,
+     "building": 258462,
+     "building_as_sky": 449,
+     "vegetation": 2547,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 28569,
+     "either": 29992,
+     "sky": 29240,
+     "labelled": 328799,
+     "window": 5269,
+     "window_as_sky": 0,
+     "building": 258462,
+     "building_as_sky": 752,
+     "vegetation": 2547,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 28569,
+     "either": 29773,
+     "sky": 29240,
+     "labelled": 328799,
+     "window": 5269,
+     "window_as_sky": 0,
+     "building": 258462,
+     "building_as_sky": 533,
+     "vegetation": 2547,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_bost27.jpg": {
+    "coarse": {
+     "both": 6166,
+     "either": 6610,
+     "sky": 6439,
+     "labelled": 259850,
+     "window": 37928,
+     "window_as_sky": 0,
+     "building": 137560,
+     "building_as_sky": 26,
+     "vegetation": 2192,
+     "vegetation_as_sky": 145
+    },
+    "no_rule": {
+     "both": 6138,
+     "either": 6644,
+     "sky": 6439,
+     "labelled": 259850,
+     "window": 37928,
+     "window_as_sky": 31,
+     "building": 137560,
+     "building_as_sky": 26,
+     "vegetation": 2192,
+     "vegetation_as_sky": 148
+    },
+    "fused": {
+     "both": 6138,
+     "either": 6602,
+     "sky": 6439,
+     "labelled": 259850,
+     "window": 37928,
+     "window_as_sky": 0,
+     "building": 137560,
+     "building_as_sky": 15,
+     "vegetation": 2192,
+     "vegetation_as_sky": 148
+    }
+   },
+   "static_boston_street_april__p1010249.jpg": {
+    "coarse": {
+     "both": 17338,
+     "either": 54128,
+     "sky": 17846,
+     "labelled": 337398,
+     "window": 0,
+     "window_as_sky": 0,
+     "building": 15849,
+     "building_as_sky": 0,
+     "vegetation": 200387,
+     "vegetation_as_sky": 36282
+    },
+    "no_rule": {
+     "both": 17331,
+     "either": 55324,
+     "sky": 17846,
+     "labelled": 337398,
+     "window": 0,
+     "window_as_sky": 0,
+     "building": 15849,
+     "building_as_sky": 2,
+     "vegetation": 200387,
+     "vegetation_as_sky": 37418
+    },
+    "fused": {
+     "both": 17331,
+     "either": 55217,
+     "sky": 17846,
+     "labelled": 337398,
+     "window": 0,
+     "window_as_sky": 0,
+     "building": 15849,
+     "building_as_sky": 0,
+     "vegetation": 200387,
+     "vegetation_as_sky": 37371
+    }
+   },
+   "static_outdoor_street_village_puigpunyent_mallorca_spain__IMG_4202.jpg": {
+    "coarse": {
+     "both": 91464,
+     "either": 98782,
+     "sky": 98059,
+     "labelled": 320353,
+     "window": 175,
+     "window_as_sky": 0,
+     "building": 56581,
+     "building_as_sky": 84,
+     "vegetation": 54264,
+     "vegetation_as_sky": 639
+    },
+    "no_rule": {
+     "both": 91403,
+     "either": 99062,
+     "sky": 98059,
+     "labelled": 320353,
+     "window": 175,
+     "window_as_sky": 0,
+     "building": 56581,
+     "building_as_sky": 37,
+     "vegetation": 54264,
+     "vegetation_as_sky": 966
+    },
+    "fused": {
+     "both": 91403,
+     "either": 99062,
+     "sky": 98059,
+     "labelled": 320353,
+     "window": 175,
+     "window_as_sky": 0,
+     "building": 56581,
+     "building_as_sky": 37,
+     "vegetation": 54264,
+     "vegetation_as_sky": 966
+    }
+   },
+   "static_outdoor_italy_submitted_alyosha_efros__IMG_0242.jpg": {
+    "coarse": {
+     "both": 36631,
+     "either": 37455,
+     "sky": 37436,
+     "labelled": 347533,
+     "window": 11221,
+     "window_as_sky": 0,
+     "building": 245518,
+     "building_as_sky": 19,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 36511,
+     "either": 38464,
+     "sky": 37436,
+     "labelled": 347533,
+     "window": 11221,
+     "window_as_sky": 0,
+     "building": 245518,
+     "building_as_sky": 1028,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 36511,
+     "either": 38304,
+     "sky": 37436,
+     "labelled": 347533,
+     "window": 11221,
+     "window_as_sky": 0,
+     "building": 245518,
+     "building_as_sky": 868,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_street_city_madrid_spain__IMG_3160.jpg": {
+    "coarse": {
+     "both": 60257,
+     "either": 60906,
+     "sky": 60825,
+     "labelled": 348275,
+     "window": 13717,
+     "window_as_sky": 0,
+     "building": 190005,
+     "building_as_sky": 81,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 60126,
+     "either": 61014,
+     "sky": 60825,
+     "labelled": 348275,
+     "window": 13717,
+     "window_as_sky": 0,
+     "building": 190005,
+     "building_as_sky": 189,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 60126,
+     "either": 60904,
+     "sky": 60825,
+     "labelled": 348275,
+     "window": 13717,
+     "window_as_sky": 0,
+     "building": 190005,
+     "building_as_sky": 79,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_street_village_puigpunyent_mallorca_spain__IMG_4222.jpg": {
+    "coarse": {
+     "both": 60073,
+     "either": 64564,
+     "sky": 62798,
+     "labelled": 339914,
+     "window": 2178,
+     "window_as_sky": 0,
+     "building": 124849,
+     "building_as_sky": 647,
+     "vegetation": 47613,
+     "vegetation_as_sky": 1119
+    },
+    "no_rule": {
+     "both": 60531,
+     "either": 65260,
+     "sky": 62798,
+     "labelled": 339914,
+     "window": 2178,
+     "window_as_sky": 0,
+     "building": 124849,
+     "building_as_sky": 635,
+     "vegetation": 47613,
+     "vegetation_as_sky": 1827
+    },
+    "fused": {
+     "both": 60531,
+     "either": 65255,
+     "sky": 62798,
+     "labelled": 339914,
+     "window": 2178,
+     "window_as_sky": 0,
+     "building": 124849,
+     "building_as_sky": 635,
+     "vegetation": 47613,
+     "vegetation_as_sky": 1822
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_bost29.jpg": {
+    "coarse": {
+     "both": 42185,
+     "either": 46228,
+     "sky": 43947,
+     "labelled": 254234,
+     "window": 15554,
+     "window_as_sky": 0,
+     "building": 116336,
+     "building_as_sky": 824,
+     "vegetation": 27644,
+     "vegetation_as_sky": 1457
+    },
+    "no_rule": {
+     "both": 42340,
+     "either": 46186,
+     "sky": 43947,
+     "labelled": 254234,
+     "window": 15554,
+     "window_as_sky": 4,
+     "building": 116336,
+     "building_as_sky": 772,
+     "vegetation": 27644,
+     "vegetation_as_sky": 1463
+    },
+    "fused": {
+     "both": 42340,
+     "either": 46182,
+     "sky": 43947,
+     "labelled": 254234,
+     "window": 15554,
+     "window_as_sky": 0,
+     "building": 116336,
+     "building_as_sky": 772,
+     "vegetation": 27644,
+     "vegetation_as_sky": 1463
+    }
+   },
+   "static_boston_street_april__p1010236.jpg": {
+    "coarse": {
+     "both": 2340,
+     "either": 2569,
+     "sky": 2525,
+     "labelled": 321501,
+     "window": 55122,
+     "window_as_sky": 0,
+     "building": 125999,
+     "building_as_sky": 44,
+     "vegetation": 27627,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 2337,
+     "either": 8773,
+     "sky": 2525,
+     "labelled": 321501,
+     "window": 55122,
+     "window_as_sky": 6066,
+     "building": 125999,
+     "building_as_sky": 182,
+     "vegetation": 27627,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 2337,
+     "either": 2778,
+     "sky": 2525,
+     "labelled": 321501,
+     "window": 55122,
+     "window_as_sky": 193,
+     "building": 125999,
+     "building_as_sky": 60,
+     "vegetation": 27627,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_boston_street_april__p1010088.jpg": {
+    "coarse": {
+     "both": 63417,
+     "either": 66002,
+     "sky": 63815,
+     "labelled": 304621,
+     "window": 19147,
+     "window_as_sky": 0,
+     "building": 101472,
+     "building_as_sky": 142,
+     "vegetation": 54165,
+     "vegetation_as_sky": 2045
+    },
+    "no_rule": {
+     "both": 63371,
+     "either": 67322,
+     "sky": 63815,
+     "labelled": 304621,
+     "window": 19147,
+     "window_as_sky": 50,
+     "building": 101472,
+     "building_as_sky": 977,
+     "vegetation": 54165,
+     "vegetation_as_sky": 2444
+    },
+    "fused": {
+     "both": 63371,
+     "either": 66518,
+     "sky": 63815,
+     "labelled": 304621,
+     "window": 19147,
+     "window_as_sky": 14,
+     "building": 101472,
+     "building_as_sky": 266,
+     "vegetation": 54165,
+     "vegetation_as_sky": 2423
+    }
+   },
+   "static_outdoor_urban_city_street_coruna_spain__IMG_7944.jpg": {
+    "coarse": {
+     "both": 4139,
+     "either": 4818,
+     "sky": 4818,
+     "labelled": 294793,
+     "window": 19490,
+     "window_as_sky": 0,
+     "building": 193725,
+     "building_as_sky": 0,
+     "vegetation": 532,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 4058,
+     "either": 4823,
+     "sky": 4818,
+     "labelled": 294793,
+     "window": 19490,
+     "window_as_sky": 0,
+     "building": 193725,
+     "building_as_sky": 0,
+     "vegetation": 532,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 4058,
+     "either": 4818,
+     "sky": 4818,
+     "labelled": 294793,
+     "window": 19490,
+     "window_as_sky": 0,
+     "building": 193725,
+     "building_as_sky": 0,
+     "vegetation": 532,
+     "vegetation_as_sky": 0
+    }
+   },
+   "05june05_static_street_boston__p1010839.jpg": {
+    "coarse": {
+     "both": 23897,
+     "either": 29169,
+     "sky": 27983,
+     "labelled": 314140,
+     "window": 0,
+     "window_as_sky": 0,
+     "building": 7974,
+     "building_as_sky": 0,
+     "vegetation": 159034,
+     "vegetation_as_sky": 1186
+    },
+    "no_rule": {
+     "both": 23824,
+     "either": 29587,
+     "sky": 27983,
+     "labelled": 314140,
+     "window": 0,
+     "window_as_sky": 0,
+     "building": 7974,
+     "building_as_sky": 32,
+     "vegetation": 159034,
+     "vegetation_as_sky": 1571
+    },
+    "fused": {
+     "both": 23824,
+     "either": 29513,
+     "sky": 27983,
+     "labelled": 314140,
+     "window": 0,
+     "window_as_sky": 0,
+     "building": 7974,
+     "building_as_sky": 32,
+     "vegetation": 159034,
+     "vegetation_as_sky": 1498
+    }
+   },
+   "barcelona_static_street__p1010573.jpg": {
+    "coarse": {
+     "both": 16260,
+     "either": 26071,
+     "sky": 25146,
+     "labelled": 340420,
+     "window": 1418,
+     "window_as_sky": 0,
+     "building": 134632,
+     "building_as_sky": 113,
+     "vegetation": 59168,
+     "vegetation_as_sky": 812
+    },
+    "no_rule": {
+     "both": 16324,
+     "either": 30438,
+     "sky": 25146,
+     "labelled": 340420,
+     "window": 1418,
+     "window_as_sky": 0,
+     "building": 134632,
+     "building_as_sky": 3756,
+     "vegetation": 59168,
+     "vegetation_as_sky": 1209
+    },
+    "fused": {
+     "both": 16324,
+     "either": 26860,
+     "sky": 25146,
+     "labelled": 340420,
+     "window": 1418,
+     "window_as_sky": 0,
+     "building": 134632,
+     "building_as_sky": 505,
+     "vegetation": 59168,
+     "vegetation_as_sky": 1209
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__street_gre91.jpg": {
+    "coarse": {
+     "both": 25287,
+     "either": 25998,
+     "sky": 25837,
+     "labelled": 256492,
+     "window": 3805,
+     "window_as_sky": 0,
+     "building": 132234,
+     "building_as_sky": 161,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 25365,
+     "either": 26034,
+     "sky": 25837,
+     "labelled": 256492,
+     "window": 3805,
+     "window_as_sky": 0,
+     "building": 132234,
+     "building_as_sky": 197,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 25365,
+     "either": 25995,
+     "sky": 25837,
+     "labelled": 256492,
+     "window": 3805,
+     "window_as_sky": 0,
+     "building": 132234,
+     "building_as_sky": 158,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_street_city_cambridge_uk__IMG_8934.jpg": {
+    "coarse": {
+     "both": 95131,
+     "either": 99431,
+     "sky": 98486,
+     "labelled": 328495,
+     "window": 2527,
+     "window_as_sky": 0,
+     "building": 133668,
+     "building_as_sky": 791,
+     "vegetation": 9350,
+     "vegetation_as_sky": 154
+    },
+    "no_rule": {
+     "both": 95215,
+     "either": 99403,
+     "sky": 98486,
+     "labelled": 328495,
+     "window": 2527,
+     "window_as_sky": 0,
+     "building": 133668,
+     "building_as_sky": 679,
+     "vegetation": 9350,
+     "vegetation_as_sky": 238
+    },
+    "fused": {
+     "both": 95215,
+     "either": 99403,
+     "sky": 98486,
+     "labelled": 328495,
+     "window": 2527,
+     "window_as_sky": 0,
+     "building": 133668,
+     "building_as_sky": 679,
+     "vegetation": 9350,
+     "vegetation_as_sky": 238
+    }
+   },
+   "static_barcelona_street_city_outdoor_2_2005__img_0662.jpg": {
+    "coarse": {
+     "both": 10444,
+     "either": 12331,
+     "sky": 10770,
+     "labelled": 347378,
+     "window": 2049,
+     "window_as_sky": 0,
+     "building": 191594,
+     "building_as_sky": 1561,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 10593,
+     "either": 14535,
+     "sky": 10770,
+     "labelled": 347378,
+     "window": 2049,
+     "window_as_sky": 114,
+     "building": 191594,
+     "building_as_sky": 3647,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 10593,
+     "either": 13798,
+     "sky": 10770,
+     "labelled": 347378,
+     "window": 2049,
+     "window_as_sky": 0,
+     "building": 191594,
+     "building_as_sky": 3028,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_urban_city_street_coruna_spain__IMG_8080.jpg": {
+    "coarse": {
+     "both": 48844,
+     "either": 53050,
+     "sky": 51483,
+     "labelled": 336840,
+     "window": 2906,
+     "window_as_sky": 0,
+     "building": 137414,
+     "building_as_sky": 1334,
+     "vegetation": 25615,
+     "vegetation_as_sky": 233
+    },
+    "no_rule": {
+     "both": 48538,
+     "either": 53333,
+     "sky": 51483,
+     "labelled": 336840,
+     "window": 2906,
+     "window_as_sky": 0,
+     "building": 137414,
+     "building_as_sky": 1509,
+     "vegetation": 25615,
+     "vegetation_as_sky": 341
+    },
+    "fused": {
+     "both": 48538,
+     "either": 53330,
+     "sky": 51483,
+     "labelled": 336840,
+     "window": 2906,
+     "window_as_sky": 0,
+     "building": 137414,
+     "building_as_sky": 1506,
+     "vegetation": 25615,
+     "vegetation_as_sky": 341
+    }
+   },
+   "05june05_static_street_boston__p1010765.jpg": {
+    "coarse": {
+     "both": 49385,
+     "either": 56905,
+     "sky": 53798,
+     "labelled": 339729,
+     "window": 12990,
+     "window_as_sky": 0,
+     "building": 103585,
+     "building_as_sky": 326,
+     "vegetation": 36675,
+     "vegetation_as_sky": 2781
+    },
+    "no_rule": {
+     "both": 49511,
+     "either": 57393,
+     "sky": 53798,
+     "labelled": 339729,
+     "window": 12990,
+     "window_as_sky": 0,
+     "building": 103585,
+     "building_as_sky": 293,
+     "vegetation": 36675,
+     "vegetation_as_sky": 3296
+    },
+    "fused": {
+     "both": 49511,
+     "either": 57381,
+     "sky": 53798,
+     "labelled": 339729,
+     "window": 12990,
+     "window_as_sky": 0,
+     "building": 103585,
+     "building_as_sky": 287,
+     "vegetation": 36675,
+     "vegetation_as_sky": 3296
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__tallbuilding_city47.jpg": {
+    "coarse": {
+     "both": 51783,
+     "either": 68018,
+     "sky": 66964,
+     "labelled": 258028,
+     "window": 608,
+     "window_as_sky": 0,
+     "building": 169809,
+     "building_as_sky": 765,
+     "vegetation": 20647,
+     "vegetation_as_sky": 289
+    },
+    "no_rule": {
+     "both": 51226,
+     "either": 68466,
+     "sky": 66964,
+     "labelled": 258028,
+     "window": 608,
+     "window_as_sky": 113,
+     "building": 169809,
+     "building_as_sky": 1240,
+     "vegetation": 20647,
+     "vegetation_as_sky": 149
+    },
+    "fused": {
+     "both": 51226,
+     "either": 68032,
+     "sky": 66964,
+     "labelled": 258028,
+     "window": 608,
+     "window_as_sky": 0,
+     "building": 169809,
+     "building_as_sky": 919,
+     "vegetation": 20647,
+     "vegetation_as_sky": 149
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_gre446.jpg": {
+    "coarse": {
+     "both": 51310,
+     "either": 53106,
+     "sky": 53098,
+     "labelled": 230131,
+     "window": 2613,
+     "window_as_sky": 0,
+     "building": 141520,
+     "building_as_sky": 8,
+     "vegetation": 6795,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 51492,
+     "either": 53098,
+     "sky": 53098,
+     "labelled": 230131,
+     "window": 2613,
+     "window_as_sky": 0,
+     "building": 141520,
+     "building_as_sky": 0,
+     "vegetation": 6795,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 51492,
+     "either": 53098,
+     "sky": 53098,
+     "labelled": 230131,
+     "window": 2613,
+     "window_as_sky": 0,
+     "building": 141520,
+     "building_as_sky": 0,
+     "vegetation": 6795,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0480.jpg": {
+    "coarse": {
+     "both": 26550,
+     "either": 28479,
+     "sky": 28466,
+     "labelled": 345760,
+     "window": 28161,
+     "window_as_sky": 0,
+     "building": 261588,
+     "building_as_sky": 13,
+     "vegetation": 2639,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 26556,
+     "either": 32222,
+     "sky": 28466,
+     "labelled": 345760,
+     "window": 28161,
+     "window_as_sky": 0,
+     "building": 261588,
+     "building_as_sky": 3756,
+     "vegetation": 2639,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 26556,
+     "either": 28676,
+     "sky": 28466,
+     "labelled": 345760,
+     "window": 28161,
+     "window_as_sky": 0,
+     "building": 261588,
+     "building_as_sky": 210,
+     "vegetation": 2639,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_barcelona_street_city_outdoor_2005__img_0455.jpg": {
+    "coarse": {
+     "both": 6859,
+     "either": 7752,
+     "sky": 6981,
+     "labelled": 308319,
+     "window": 670,
+     "window_as_sky": 0,
+     "building": 80023,
+     "building_as_sky": 771,
+     "vegetation": 86771,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 6886,
+     "either": 8382,
+     "sky": 6981,
+     "labelled": 308319,
+     "window": 670,
+     "window_as_sky": 0,
+     "building": 80023,
+     "building_as_sky": 1288,
+     "vegetation": 86771,
+     "vegetation_as_sky": 113
+    },
+    "fused": {
+     "both": 6886,
+     "either": 8286,
+     "sky": 6981,
+     "labelled": 308319,
+     "window": 670,
+     "window_as_sky": 0,
+     "building": 80023,
+     "building_as_sky": 1268,
+     "vegetation": 86771,
+     "vegetation_as_sky": 37
+    }
+   },
+   "static_barcelona_street_city_outdoor_2_2005__img_0524.jpg": {
+    "coarse": {
+     "both": 8862,
+     "either": 10642,
+     "sky": 10235,
+     "labelled": 326346,
+     "window": 1908,
+     "window_as_sky": 0,
+     "building": 101435,
+     "building_as_sky": 165,
+     "vegetation": 33754,
+     "vegetation_as_sky": 242
+    },
+    "no_rule": {
+     "both": 8991,
+     "either": 10829,
+     "sky": 10235,
+     "labelled": 326346,
+     "window": 1908,
+     "window_as_sky": 0,
+     "building": 101435,
+     "building_as_sky": 240,
+     "vegetation": 33754,
+     "vegetation_as_sky": 354
+    },
+    "fused": {
+     "both": 8991,
+     "either": 10756,
+     "sky": 10235,
+     "labelled": 326346,
+     "window": 1908,
+     "window_as_sky": 0,
+     "building": 101435,
+     "building_as_sky": 167,
+     "vegetation": 33754,
+     "vegetation_as_sky": 354
+    }
+   },
+   "april21_static_outdoor_davis__img_0946.jpg": {
+    "coarse": {
+     "both": 49602,
+     "either": 59541,
+     "sky": 56227,
+     "labelled": 340197,
+     "window": 546,
+     "window_as_sky": 0,
+     "building": 67197,
+     "building_as_sky": 279,
+     "vegetation": 28872,
+     "vegetation_as_sky": 3035
+    },
+    "no_rule": {
+     "both": 49962,
+     "either": 59901,
+     "sky": 56227,
+     "labelled": 340197,
+     "window": 546,
+     "window_as_sky": 153,
+     "building": 67197,
+     "building_as_sky": 716,
+     "vegetation": 28872,
+     "vegetation_as_sky": 2798
+    },
+    "fused": {
+     "both": 49962,
+     "either": 59467,
+     "sky": 56227,
+     "labelled": 340197,
+     "window": 546,
+     "window_as_sky": 0,
+     "building": 67197,
+     "building_as_sky": 442,
+     "vegetation": 28872,
+     "vegetation_as_sky": 2798
+    }
+   },
+   "static_outdoor_urban_city_street_boston__IMG_6381.jpg": {
+    "coarse": {
+     "both": 13810,
+     "either": 19480,
+     "sky": 16741,
+     "labelled": 338339,
+     "window": 5183,
+     "window_as_sky": 0,
+     "building": 119068,
+     "building_as_sky": 192,
+     "vegetation": 77734,
+     "vegetation_as_sky": 2547
+    },
+    "no_rule": {
+     "both": 13538,
+     "either": 19725,
+     "sky": 16741,
+     "labelled": 338339,
+     "window": 5183,
+     "window_as_sky": 0,
+     "building": 119068,
+     "building_as_sky": 383,
+     "vegetation": 77734,
+     "vegetation_as_sky": 2601
+    },
+    "fused": {
+     "both": 13538,
+     "either": 19720,
+     "sky": 16741,
+     "labelled": 338339,
+     "window": 5183,
+     "window_as_sky": 0,
+     "building": 119068,
+     "building_as_sky": 383,
+     "vegetation": 77734,
+     "vegetation_as_sky": 2596
+    }
+   },
+   "static_palma_outdoor_august_2005_set4__img_2049.jpg": {
+    "coarse": {
+     "both": 1624,
+     "either": 1735,
+     "sky": 1627,
+     "labelled": 347968,
+     "window": 4830,
+     "window_as_sky": 0,
+     "building": 179646,
+     "building_as_sky": 108,
+     "vegetation": 49729,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 1627,
+     "either": 4609,
+     "sky": 1627,
+     "labelled": 347968,
+     "window": 4830,
+     "window_as_sky": 0,
+     "building": 179646,
+     "building_as_sky": 2982,
+     "vegetation": 49729,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 1627,
+     "either": 1715,
+     "sky": 1627,
+     "labelled": 347968,
+     "window": 4830,
+     "window_as_sky": 0,
+     "building": 179646,
+     "building_as_sky": 88,
+     "vegetation": 49729,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__street_par198.jpg": {
+    "coarse": {
+     "both": 60014,
+     "either": 63856,
+     "sky": 62513,
+     "labelled": 258231,
+     "window": 1153,
+     "window_as_sky": 0,
+     "building": 71653,
+     "building_as_sky": 1124,
+     "vegetation": 1610,
+     "vegetation_as_sky": 219
+    },
+    "no_rule": {
+     "both": 59862,
+     "either": 63813,
+     "sky": 62513,
+     "labelled": 258231,
+     "window": 1153,
+     "window_as_sky": 0,
+     "building": 71653,
+     "building_as_sky": 1085,
+     "vegetation": 1610,
+     "vegetation_as_sky": 213
+    },
+    "fused": {
+     "both": 59862,
+     "either": 63789,
+     "sky": 62513,
+     "labelled": 258231,
+     "window": 1153,
+     "window_as_sky": 0,
+     "building": 71653,
+     "building_as_sky": 1061,
+     "vegetation": 1610,
+     "vegetation_as_sky": 213
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_art1269.jpg": {
+    "coarse": {
+     "both": 28162,
+     "either": 30773,
+     "sky": 29076,
+     "labelled": 259866,
+     "window": 8683,
+     "window_as_sky": 0,
+     "building": 216979,
+     "building_as_sky": 1697,
+     "vegetation": 749,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 28094,
+     "either": 30765,
+     "sky": 29076,
+     "labelled": 259866,
+     "window": 8683,
+     "window_as_sky": 0,
+     "building": 216979,
+     "building_as_sky": 1689,
+     "vegetation": 749,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 28094,
+     "either": 30762,
+     "sky": 29076,
+     "labelled": 259866,
+     "window": 8683,
+     "window_as_sky": 0,
+     "building": 216979,
+     "building_as_sky": 1686,
+     "vegetation": 749,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__street_par20.jpg": {
+    "coarse": {
+     "both": 25732,
+     "either": 27730,
+     "sky": 26519,
+     "labelled": 249112,
+     "window": 7130,
+     "window_as_sky": 0,
+     "building": 115520,
+     "building_as_sky": 1211,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 25792,
+     "either": 28341,
+     "sky": 26519,
+     "labelled": 249112,
+     "window": 7130,
+     "window_as_sky": 0,
+     "building": 115520,
+     "building_as_sky": 1803,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 25792,
+     "either": 28093,
+     "sky": 26519,
+     "labelled": 249112,
+     "window": 7130,
+     "window_as_sky": 0,
+     "building": 115520,
+     "building_as_sky": 1574,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_gre98.jpg": {
+    "coarse": {
+     "both": 14883,
+     "either": 16118,
+     "sky": 16088,
+     "labelled": 260094,
+     "window": 66986,
+     "window_as_sky": 0,
+     "building": 169553,
+     "building_as_sky": 30,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 14900,
+     "either": 16132,
+     "sky": 16088,
+     "labelled": 260094,
+     "window": 66986,
+     "window_as_sky": 15,
+     "building": 169553,
+     "building_as_sky": 29,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 14900,
+     "either": 16116,
+     "sky": 16088,
+     "labelled": 260094,
+     "window": 66986,
+     "window_as_sky": 0,
+     "building": 169553,
+     "building_as_sky": 28,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_road_mallorca_spain__IMG_0629.jpg": {
+    "coarse": {
+     "both": 151719,
+     "either": 155520,
+     "sky": 154257,
+     "labelled": 324212,
+     "window": 1692,
+     "window_as_sky": 0,
+     "building": 67844,
+     "building_as_sky": 657,
+     "vegetation": 13324,
+     "vegetation_as_sky": 606
+    },
+    "no_rule": {
+     "both": 152507,
+     "either": 155575,
+     "sky": 154257,
+     "labelled": 324212,
+     "window": 1692,
+     "window_as_sky": 0,
+     "building": 67844,
+     "building_as_sky": 535,
+     "vegetation": 13324,
+     "vegetation_as_sky": 783
+    },
+    "fused": {
+     "both": 152507,
+     "either": 155575,
+     "sky": 154257,
+     "labelled": 324212,
+     "window": 1692,
+     "window_as_sky": 0,
+     "building": 67844,
+     "building_as_sky": 535,
+     "vegetation": 13324,
+     "vegetation_as_sky": 783
+    }
+   },
+   "static_outdoor_street_city_barcelona_spain_night__img_1941.jpg": {
+    "coarse": {
+     "both": 25568,
+     "either": 28194,
+     "sky": 25847,
+     "labelled": 385392,
+     "window": 1004,
+     "window_as_sky": 0,
+     "building": 231454,
+     "building_as_sky": 2347,
+     "vegetation": 2904,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 25666,
+     "either": 41855,
+     "sky": 25847,
+     "labelled": 385392,
+     "window": 1004,
+     "window_as_sky": 0,
+     "building": 231454,
+     "building_as_sky": 16002,
+     "vegetation": 2904,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 25666,
+     "either": 29124,
+     "sky": 25847,
+     "labelled": 385392,
+     "window": 1004,
+     "window_as_sky": 0,
+     "building": 231454,
+     "building_as_sky": 3277,
+     "vegetation": 2904,
+     "vegetation_as_sky": 0
+    }
+   },
+   "05june05_static_street_boston__p1010898.jpg": {
+    "coarse": {
+     "both": 39260,
+     "either": 45175,
+     "sky": 40765,
+     "labelled": 337309,
+     "window": 29616,
+     "window_as_sky": 2238,
+     "building": 182470,
+     "building_as_sky": 1574,
+     "vegetation": 39190,
+     "vegetation_as_sky": 598
+    },
+    "no_rule": {
+     "both": 39464,
+     "either": 45332,
+     "sky": 40765,
+     "labelled": 337309,
+     "window": 29616,
+     "window_as_sky": 2330,
+     "building": 182470,
+     "building_as_sky": 1503,
+     "vegetation": 39190,
+     "vegetation_as_sky": 691
+    },
+    "fused": {
+     "both": 39464,
+     "either": 45287,
+     "sky": 40765,
+     "labelled": 337309,
+     "window": 29616,
+     "window_as_sky": 2328,
+     "building": 182470,
+     "building_as_sky": 1503,
+     "vegetation": 39190,
+     "vegetation_as_sky": 691
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0766.jpg": {
+    "coarse": {
+     "both": 45954,
+     "either": 48039,
+     "sky": 46962,
+     "labelled": 319856,
+     "window": 7307,
+     "window_as_sky": 0,
+     "building": 123517,
+     "building_as_sky": 580,
+     "vegetation": 48932,
+     "vegetation_as_sky": 497
+    },
+    "no_rule": {
+     "both": 46295,
+     "either": 50020,
+     "sky": 46962,
+     "labelled": 319856,
+     "window": 7307,
+     "window_as_sky": 0,
+     "building": 123517,
+     "building_as_sky": 1724,
+     "vegetation": 48932,
+     "vegetation_as_sky": 1334
+    },
+    "fused": {
+     "both": 46295,
+     "either": 49826,
+     "sky": 46962,
+     "labelled": 319856,
+     "window": 7307,
+     "window_as_sky": 0,
+     "building": 123517,
+     "building_as_sky": 1530,
+     "vegetation": 48932,
+     "vegetation_as_sky": 1334
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_boston383.jpg": {
+    "coarse": {
+     "both": 9157,
+     "either": 9507,
+     "sky": 9506,
+     "labelled": 257776,
+     "window": 16583,
+     "window_as_sky": 0,
+     "building": 123784,
+     "building_as_sky": 1,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 9110,
+     "either": 10779,
+     "sky": 9506,
+     "labelled": 257776,
+     "window": 16583,
+     "window_as_sky": 2,
+     "building": 123784,
+     "building_as_sky": 1268,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 9110,
+     "either": 9637,
+     "sky": 9506,
+     "labelled": 257776,
+     "window": 16583,
+     "window_as_sky": 0,
+     "building": 123784,
+     "building_as_sky": 131,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_urban_city_london_uk__dsc07236.jpg": {
+    "coarse": {
+     "both": 92962,
+     "either": 94360,
+     "sky": 93632,
+     "labelled": 282511,
+     "window": 735,
+     "window_as_sky": 0,
+     "building": 176539,
+     "building_as_sky": 728,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 92984,
+     "either": 94497,
+     "sky": 93632,
+     "labelled": 282511,
+     "window": 735,
+     "window_as_sky": 0,
+     "building": 176539,
+     "building_as_sky": 865,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 92984,
+     "either": 94429,
+     "sky": 93632,
+     "labelled": 282511,
+     "window": 735,
+     "window_as_sky": 0,
+     "building": 176539,
+     "building_as_sky": 797,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_boston_street_april__p1010173.jpg": {
+    "coarse": {
+     "both": 24318,
+     "either": 25658,
+     "sky": 24987,
+     "labelled": 347067,
+     "window": 35001,
+     "window_as_sky": 0,
+     "building": 162468,
+     "building_as_sky": 671,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 24332,
+     "either": 25611,
+     "sky": 24987,
+     "labelled": 347067,
+     "window": 35001,
+     "window_as_sky": 0,
+     "building": 162468,
+     "building_as_sky": 624,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 24332,
+     "either": 25611,
+     "sky": 24987,
+     "labelled": 347067,
+     "window": 35001,
+     "window_as_sky": 0,
+     "building": 162468,
+     "building_as_sky": 624,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "05june05_static_street_boston__p1010756.jpg": {
+    "coarse": {
+     "both": 56179,
+     "either": 64880,
+     "sky": 59634,
+     "labelled": 324417,
+     "window": 5222,
+     "window_as_sky": 0,
+     "building": 42346,
+     "building_as_sky": 312,
+     "vegetation": 90276,
+     "vegetation_as_sky": 4934
+    },
+    "no_rule": {
+     "both": 56143,
+     "either": 65663,
+     "sky": 59634,
+     "labelled": 324417,
+     "window": 5222,
+     "window_as_sky": 4,
+     "building": 42346,
+     "building_as_sky": 498,
+     "vegetation": 90276,
+     "vegetation_as_sky": 5525
+    },
+    "fused": {
+     "both": 56143,
+     "either": 65642,
+     "sky": 59634,
+     "labelled": 324417,
+     "window": 5222,
+     "window_as_sky": 4,
+     "building": 42346,
+     "building_as_sky": 479,
+     "vegetation": 90276,
+     "vegetation_as_sky": 5525
+    }
+   },
+   "static_submitted_saxena_chung_ng_nips2005_learningdepth__img-10.21op9-p-015t000.jpg": {
+    "coarse": {
+     "both": 54735,
+     "either": 56273,
+     "sky": 55357,
+     "labelled": 328264,
+     "window": 2212,
+     "window_as_sky": 0,
+     "building": 110766,
+     "building_as_sky": 282,
+     "vegetation": 35769,
+     "vegetation_as_sky": 634
+    },
+    "no_rule": {
+     "both": 54502,
+     "either": 56167,
+     "sky": 55357,
+     "labelled": 328264,
+     "window": 2212,
+     "window_as_sky": 7,
+     "building": 110766,
+     "building_as_sky": 228,
+     "vegetation": 35769,
+     "vegetation_as_sky": 575
+    },
+    "fused": {
+     "both": 54502,
+     "either": 56112,
+     "sky": 55357,
+     "labelled": 328264,
+     "window": 2212,
+     "window_as_sky": 0,
+     "building": 110766,
+     "building_as_sky": 180,
+     "vegetation": 35769,
+     "vegetation_as_sky": 575
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_art1026.jpg": {
+    "coarse": {
+     "both": 67308,
+     "either": 69515,
+     "sky": 69515,
+     "labelled": 258354,
+     "window": 3238,
+     "window_as_sky": 0,
+     "building": 91542,
+     "building_as_sky": 0,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 67580,
+     "either": 69524,
+     "sky": 69515,
+     "labelled": 258354,
+     "window": 3238,
+     "window_as_sky": 0,
+     "building": 91542,
+     "building_as_sky": 9,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 67580,
+     "either": 69516,
+     "sky": 69515,
+     "labelled": 258354,
+     "window": 3238,
+     "window_as_sky": 0,
+     "building": 91542,
+     "building_as_sky": 1,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_hous126.jpg": {
+    "coarse": {
+     "both": 15205,
+     "either": 16094,
+     "sky": 15940,
+     "labelled": 220515,
+     "window": 9735,
+     "window_as_sky": 0,
+     "building": 194840,
+     "building_as_sky": 154,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 15162,
+     "either": 16087,
+     "sky": 15940,
+     "labelled": 220515,
+     "window": 9735,
+     "window_as_sky": 0,
+     "building": 194840,
+     "building_as_sky": 147,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 15162,
+     "either": 16087,
+     "sky": 15940,
+     "labelled": 220515,
+     "window": 9735,
+     "window_as_sky": 0,
+     "building": 194840,
+     "building_as_sky": 147,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_street_city_cambridge_uk__IMG_8957.jpg": {
+    "coarse": {
+     "both": 37147,
+     "either": 39752,
+     "sky": 37376,
+     "labelled": 320834,
+     "window": 14150,
+     "window_as_sky": 0,
+     "building": 179918,
+     "building_as_sky": 330,
+     "vegetation": 6610,
+     "vegetation_as_sky": 2046
+    },
+    "no_rule": {
+     "both": 37069,
+     "either": 40454,
+     "sky": 37376,
+     "labelled": 320834,
+     "window": 14150,
+     "window_as_sky": 0,
+     "building": 179918,
+     "building_as_sky": 1086,
+     "vegetation": 6610,
+     "vegetation_as_sky": 1992
+    },
+    "fused": {
+     "both": 37069,
+     "either": 39613,
+     "sky": 37376,
+     "labelled": 320834,
+     "window": 14150,
+     "window_as_sky": 0,
+     "building": 179918,
+     "building_as_sky": 245,
+     "vegetation": 6610,
+     "vegetation_as_sky": 1992
+    }
+   },
+   "static_outdoor_urban_city_street_boston__IMG_6469.jpg": {
+    "coarse": {
+     "both": 17312,
+     "either": 19511,
+     "sky": 17597,
+     "labelled": 308372,
+     "window": 5697,
+     "window_as_sky": 0,
+     "building": 102143,
+     "building_as_sky": 121,
+     "vegetation": 154224,
+     "vegetation_as_sky": 1793
+    },
+    "no_rule": {
+     "both": 17288,
+     "either": 19669,
+     "sky": 17597,
+     "labelled": 308372,
+     "window": 5697,
+     "window_as_sky": 23,
+     "building": 102143,
+     "building_as_sky": 543,
+     "vegetation": 154224,
+     "vegetation_as_sky": 1506
+    },
+    "fused": {
+     "both": 17288,
+     "either": 19202,
+     "sky": 17597,
+     "labelled": 308372,
+     "window": 5697,
+     "window_as_sky": 0,
+     "building": 102143,
+     "building_as_sky": 116,
+     "vegetation": 154224,
+     "vegetation_as_sky": 1489
+    }
+   },
+   "static_outdoor_italy_submitted_alyosha_efros__IMG_0151.jpg": {
+    "coarse": {
+     "both": 239738,
+     "either": 242232,
+     "sky": 241854,
+     "labelled": 281699,
+     "window": 1359,
+     "window_as_sky": 0,
+     "building": 38486,
+     "building_as_sky": 378,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 239605,
+     "either": 242048,
+     "sky": 241854,
+     "labelled": 281699,
+     "window": 1359,
+     "window_as_sky": 0,
+     "building": 38486,
+     "building_as_sky": 194,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 239605,
+     "either": 242048,
+     "sky": 241854,
+     "labelled": 281699,
+     "window": 1359,
+     "window_as_sky": 0,
+     "building": 38486,
+     "building_as_sky": 194,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "boston_static_street__0095.jpg": {
+    "coarse": {
+     "both": 7064,
+     "either": 7251,
+     "sky": 7237,
+     "labelled": 346146,
+     "window": 20535,
+     "window_as_sky": 0,
+     "building": 177691,
+     "building_as_sky": 14,
+     "vegetation": 13907,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 7053,
+     "either": 7249,
+     "sky": 7237,
+     "labelled": 346146,
+     "window": 20535,
+     "window_as_sky": 0,
+     "building": 177691,
+     "building_as_sky": 12,
+     "vegetation": 13907,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 7053,
+     "either": 7244,
+     "sky": 7237,
+     "labelled": 346146,
+     "window": 20535,
+     "window_as_sky": 0,
+     "building": 177691,
+     "building_as_sky": 7,
+     "vegetation": 13907,
+     "vegetation_as_sky": 0
+    }
+   },
+   "database_static_street__urb808.jpg": {
+    "coarse": {
+     "both": 81772,
+     "either": 83759,
+     "sky": 81776,
+     "labelled": 258163,
+     "window": 12086,
+     "window_as_sky": 0,
+     "building": 117278,
+     "building_as_sky": 1983,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 81776,
+     "either": 83904,
+     "sky": 81776,
+     "labelled": 258163,
+     "window": 12086,
+     "window_as_sky": 0,
+     "building": 117278,
+     "building_as_sky": 2128,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 81776,
+     "either": 83904,
+     "sky": 81776,
+     "labelled": 258163,
+     "window": 12086,
+     "window_as_sky": 0,
+     "building": 117278,
+     "building_as_sky": 2128,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_urban_city_street_boston__IMG_6434.jpg": {
+    "coarse": {
+     "both": 0,
+     "either": 34851,
+     "sky": 34851,
+     "labelled": 343354,
+     "window": 14121,
+     "window_as_sky": 0,
+     "building": 220025,
+     "building_as_sky": 0,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 0,
+     "either": 34851,
+     "sky": 34851,
+     "labelled": 343354,
+     "window": 14121,
+     "window_as_sky": 0,
+     "building": 220025,
+     "building_as_sky": 0,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 0,
+     "either": 34851,
+     "sky": 34851,
+     "labelled": 343354,
+     "window": 14121,
+     "window_as_sky": 0,
+     "building": 220025,
+     "building_as_sky": 0,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_urban_city_street_coruna_spain__IMG_8164.jpg": {
+    "coarse": {
+     "both": 847,
+     "either": 963,
+     "sky": 963,
+     "labelled": 332631,
+     "window": 21541,
+     "window_as_sky": 0,
+     "building": 254242,
+     "building_as_sky": 0,
+     "vegetation": 118,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 787,
+     "either": 963,
+     "sky": 963,
+     "labelled": 332631,
+     "window": 21541,
+     "window_as_sky": 0,
+     "building": 254242,
+     "building_as_sky": 0,
+     "vegetation": 118,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 787,
+     "either": 963,
+     "sky": 963,
+     "labelled": 332631,
+     "window": 21541,
+     "window_as_sky": 0,
+     "building": 254242,
+     "building_as_sky": 0,
+     "vegetation": 118,
+     "vegetation_as_sky": 0
+    }
+   },
+   "madrid_static_street__p9110482.jpg": {
+    "coarse": {
+     "both": 5095,
+     "either": 6295,
+     "sky": 5110,
+     "labelled": 341683,
+     "window": 15321,
+     "window_as_sky": 0,
+     "building": 161115,
+     "building_as_sky": 663,
+     "vegetation": 18398,
+     "vegetation_as_sky": 522
+    },
+    "no_rule": {
+     "both": 5092,
+     "either": 7964,
+     "sky": 5110,
+     "labelled": 341683,
+     "window": 15321,
+     "window_as_sky": 156,
+     "building": 161115,
+     "building_as_sky": 2008,
+     "vegetation": 18398,
+     "vegetation_as_sky": 589
+    },
+    "fused": {
+     "both": 5092,
+     "either": 6418,
+     "sky": 5110,
+     "labelled": 341683,
+     "window": 15321,
+     "window_as_sky": 0,
+     "building": 161115,
+     "building_as_sky": 719,
+     "vegetation": 18398,
+     "vegetation_as_sky": 589
+    }
+   },
+   "static_street_outdoor_palma_mallorca_spain__IMG_0677.jpg": {
+    "coarse": {
+     "both": 41289,
+     "either": 42502,
+     "sky": 41567,
+     "labelled": 342229,
+     "window": 1310,
+     "window_as_sky": 0,
+     "building": 191401,
+     "building_as_sky": 935,
+     "vegetation": 6011,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 41278,
+     "either": 45503,
+     "sky": 41567,
+     "labelled": 342229,
+     "window": 1310,
+     "window_as_sky": 0,
+     "building": 191401,
+     "building_as_sky": 3841,
+     "vegetation": 6011,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 41278,
+     "either": 42579,
+     "sky": 41567,
+     "labelled": 342229,
+     "window": 1310,
+     "window_as_sky": 0,
+     "building": 191401,
+     "building_as_sky": 1012,
+     "vegetation": 6011,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_urban_city_street_boston__IMG_6545.jpg": {
+    "coarse": {
+     "both": 79495,
+     "either": 103279,
+     "sky": 102128,
+     "labelled": 316494,
+     "window": 5096,
+     "window_as_sky": 0,
+     "building": 117129,
+     "building_as_sky": 1151,
+     "vegetation": 5685,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 79387,
+     "either": 103421,
+     "sky": 102128,
+     "labelled": 316494,
+     "window": 5096,
+     "window_as_sky": 0,
+     "building": 117129,
+     "building_as_sky": 1160,
+     "vegetation": 5685,
+     "vegetation_as_sky": 131
+    },
+    "fused": {
+     "both": 79379,
+     "either": 103143,
+     "sky": 102128,
+     "labelled": 316494,
+     "window": 5096,
+     "window_as_sky": 0,
+     "building": 117129,
+     "building_as_sky": 1015,
+     "vegetation": 5685,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_art738.jpg": {
+    "coarse": {
+     "both": 52938,
+     "either": 55205,
+     "sky": 53541,
+     "labelled": 260418,
+     "window": 33906,
+     "window_as_sky": 0,
+     "building": 140429,
+     "building_as_sky": 1664,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 53264,
+     "either": 55804,
+     "sky": 53541,
+     "labelled": 260418,
+     "window": 33906,
+     "window_as_sky": 0,
+     "building": 140429,
+     "building_as_sky": 2263,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 53264,
+     "either": 55788,
+     "sky": 53541,
+     "labelled": 260418,
+     "window": 33906,
+     "window_as_sky": 0,
+     "building": 140429,
+     "building_as_sky": 2247,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "paris_static_street__p9050412.jpg": {
+    "coarse": {
+     "both": 25980,
+     "either": 26910,
+     "sky": 26045,
+     "labelled": 347042,
+     "window": 8932,
+     "window_as_sky": 0,
+     "building": 176032,
+     "building_as_sky": 865,
+     "vegetation": 13368,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 25984,
+     "either": 29081,
+     "sky": 26045,
+     "labelled": 347042,
+     "window": 8932,
+     "window_as_sky": 57,
+     "building": 176032,
+     "building_as_sky": 2958,
+     "vegetation": 13368,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 25984,
+     "either": 27930,
+     "sky": 26045,
+     "labelled": 347042,
+     "window": 8932,
+     "window_as_sky": 0,
+     "building": 176032,
+     "building_as_sky": 1885,
+     "vegetation": 13368,
+     "vegetation_as_sky": 0
+    }
+   },
+   "spatial_envelope_256x256_static_8outdoorcategories__insidecity_art625.jpg": {
+    "coarse": {
+     "both": 25736,
+     "either": 26168,
+     "sky": 26155,
+     "labelled": 254588,
+     "window": 4383,
+     "window_as_sky": 0,
+     "building": 177306,
+     "building_as_sky": 13,
+     "vegetation": 5183,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 25671,
+     "either": 26390,
+     "sky": 26155,
+     "labelled": 254588,
+     "window": 4383,
+     "window_as_sky": 20,
+     "building": 177306,
+     "building_as_sky": 193,
+     "vegetation": 5183,
+     "vegetation_as_sky": 5
+    },
+    "fused": {
+     "both": 25671,
+     "either": 26161,
+     "sky": 26155,
+     "labelled": 254588,
+     "window": 4383,
+     "window_as_sky": 0,
+     "building": 177306,
+     "building_as_sky": 6,
+     "vegetation": 5183,
+     "vegetation_as_sky": 0
+    }
+   },
+   "05june05_static_street_porter__p1010932.jpg": {
+    "coarse": {
+     "both": 96798,
+     "either": 98687,
+     "sky": 97511,
+     "labelled": 343746,
+     "window": 30415,
+     "window_as_sky": 0,
+     "building": 82934,
+     "building_as_sky": 392,
+     "vegetation": 14121,
+     "vegetation_as_sky": 784
+    },
+    "no_rule": {
+     "both": 96647,
+     "either": 98438,
+     "sky": 97511,
+     "labelled": 343746,
+     "window": 30415,
+     "window_as_sky": 5,
+     "building": 82934,
+     "building_as_sky": 312,
+     "vegetation": 14121,
+     "vegetation_as_sky": 579
+    },
+    "fused": {
+     "both": 96647,
+     "either": 98405,
+     "sky": 97511,
+     "labelled": 343746,
+     "window": 30415,
+     "window_as_sky": 3,
+     "building": 82934,
+     "building_as_sky": 312,
+     "vegetation": 14121,
+     "vegetation_as_sky": 579
+    }
+   },
+   "april21_static_outdoor_davis__img_0957.jpg": {
+    "coarse": {
+     "both": 14626,
+     "either": 20049,
+     "sky": 15969,
+     "labelled": 343822,
+     "window": 43033,
+     "window_as_sky": 0,
+     "building": 104873,
+     "building_as_sky": 312,
+     "vegetation": 29476,
+     "vegetation_as_sky": 3768
+    },
+    "no_rule": {
+     "both": 14394,
+     "either": 21568,
+     "sky": 15969,
+     "labelled": 343822,
+     "window": 43033,
+     "window_as_sky": 8,
+     "building": 104873,
+     "building_as_sky": 2110,
+     "vegetation": 29476,
+     "vegetation_as_sky": 3481
+    },
+    "fused": {
+     "both": 14394,
+     "either": 20016,
+     "sky": 15969,
+     "labelled": 343822,
+     "window": 43033,
+     "window_as_sky": 0,
+     "building": 104873,
+     "building_as_sky": 616,
+     "vegetation": 29476,
+     "vegetation_as_sky": 3431
+    }
+   },
+   "static_outdoor_urban_city_street_boston__IMG_6562.jpg": {
+    "coarse": {
+     "both": 31300,
+     "either": 31841,
+     "sky": 31558,
+     "labelled": 332367,
+     "window": 1489,
+     "window_as_sky": 0,
+     "building": 285075,
+     "building_as_sky": 283,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 31316,
+     "either": 36048,
+     "sky": 31558,
+     "labelled": 332367,
+     "window": 1489,
+     "window_as_sky": 0,
+     "building": 285075,
+     "building_as_sky": 4490,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 31316,
+     "either": 32509,
+     "sky": 31558,
+     "labelled": 332367,
+     "window": 1489,
+     "window_as_sky": 0,
+     "building": 285075,
+     "building_as_sky": 951,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   },
+   "static_outdoor_urban_city_street_boston__IMG_6384.jpg": {
+    "coarse": {
+     "both": 8940,
+     "either": 11385,
+     "sky": 8952,
+     "labelled": 325504,
+     "window": 4411,
+     "window_as_sky": 0,
+     "building": 123185,
+     "building_as_sky": 6,
+     "vegetation": 165432,
+     "vegetation_as_sky": 2427
+    },
+    "no_rule": {
+     "both": 8933,
+     "either": 12666,
+     "sky": 8952,
+     "labelled": 325504,
+     "window": 4411,
+     "window_as_sky": 38,
+     "building": 123185,
+     "building_as_sky": 41,
+     "vegetation": 165432,
+     "vegetation_as_sky": 3635
+    },
+    "fused": {
+     "both": 8933,
+     "either": 12629,
+     "sky": 8952,
+     "labelled": 325504,
+     "window": 4411,
+     "window_as_sky": 38,
+     "building": 123185,
+     "building_as_sky": 27,
+     "vegetation": 165432,
+     "vegetation_as_sky": 3612
+    }
+   },
+   "static_outdoor_urban_city_street_coruna_spain__IMG_8106.jpg": {
+    "coarse": {
+     "both": 48400,
+     "either": 50398,
+     "sky": 49117,
+     "labelled": 337590,
+     "window": 6532,
+     "window_as_sky": 0,
+     "building": 108694,
+     "building_as_sky": 867,
+     "vegetation": 13061,
+     "vegetation_as_sky": 414
+    },
+    "no_rule": {
+     "both": 48162,
+     "either": 51582,
+     "sky": 49117,
+     "labelled": 337590,
+     "window": 6532,
+     "window_as_sky": 188,
+     "building": 108694,
+     "building_as_sky": 1411,
+     "vegetation": 13061,
+     "vegetation_as_sky": 363
+    },
+    "fused": {
+     "both": 48162,
+     "either": 50597,
+     "sky": 49117,
+     "labelled": 337590,
+     "window": 6532,
+     "window_as_sky": 0,
+     "building": 108694,
+     "building_as_sky": 1117,
+     "vegetation": 13061,
+     "vegetation_as_sky": 363
+    }
+   },
+   "static_barcelona_street_city_outdoor_2005__img_0383.jpg": {
+    "coarse": {
+     "both": 361,
+     "either": 520,
+     "sky": 520,
+     "labelled": 344227,
+     "window": 1454,
+     "window_as_sky": 0,
+     "building": 246932,
+     "building_as_sky": 0,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "no_rule": {
+     "both": 361,
+     "either": 520,
+     "sky": 520,
+     "labelled": 344227,
+     "window": 1454,
+     "window_as_sky": 0,
+     "building": 246932,
+     "building_as_sky": 0,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    },
+    "fused": {
+     "both": 361,
+     "either": 520,
+     "sky": 520,
+     "labelled": 344227,
+     "window": 1454,
+     "window_as_sky": 0,
+     "building": 246932,
+     "building_as_sky": 0,
+     "vegetation": 0,
+     "vegetation_as_sky": 0
+    }
+   }
+  }
+ }
+}

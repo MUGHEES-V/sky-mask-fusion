@@ -62,3 +62,6 @@ The run is made once. Whatever it shows is reported, and no setting is changed a
 ## After the held-out run
 
 Nothing was changed. The run was made once, on 15 December 2026. Marks 3 and 5 were missed; the README says why.
+
+One sentence above was wrong: that the rule cannot do better than the network at windows the network already calls
+sky. There the colour model is allowed to speak, and it can take sky away. Mark 1 is judged as it was written.

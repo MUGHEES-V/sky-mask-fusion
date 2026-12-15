@@ -22,8 +22,9 @@ written first, in [PROTOCOL.md](PROTOCOL.md). Four of the six were met and two w
 | With the colour model, trusted everywhere | 0.96% | 76 of 828 | 0.8503 | 1.47% | 6.34% |
 | With the colour model, trusted only where the network agrees | 0.07% | 5 of 828 | 0.8826 | 0.65% | 6.03% |
 
-"Visible" means more than 2 per cent of the picture's window pixels. The rule cuts those pictures from 76 to 5. It
-does not beat the network alone at windows, and by its construction it cannot.
+"Visible" means more than 2 per cent of the picture's window pixels. The rule cuts those pictures from 76 to 5. The
+network alone has 1, so the fine detail below is paid for with a little window: 7,250 pixels called sky in place of
+3,725, out of 10.5 million.
 
 ![A house under a dark sky; the colour model alone marks windows and car trim as sky, the joined mask does not, apart from part of a roof window](media/rule.jpg)
 
@@ -77,7 +78,8 @@ skyfusion mask    photo.jpg --model weights/skyseg.onnx --out mask.png
 skyfusion replace photo.jpg --model weights/skyseg.onnx --sky sky.jpg --out new.png
 ```
 
-`sky.jpg` has to be a picture of nothing but sky; a field at its foot would end up behind the house. `replace` stops with exit code 1 when less than 0.5 per cent of the photo is sky. For the half-precision model:
+`sky.jpg` has to be a picture of nothing but sky, because its lower edge is put at the horizon. The pictures here use the top 28 per cent of
+`sky-a`. `replace` stops with exit code 1 when less than 0.5 per cent of the photo is sky. For the half-precision model:
 
 ```
 pip install -e ".[convert]"
@@ -126,9 +128,12 @@ pictures are here.
 - 59 tests, and 41 of 41 deliberate mistakes caught, on Windows with Python 3.12.
 - Tuning: 162 settings on 100 labelled pictures and 6 drawings (`results/tuning.json`).
 - The held-out run, once (`results/heldout.json`).
-- A clean install and `skyfusion replace` on a photo with trees, with the half-precision model.
+- `tools/fetch_model.py`, a clean install, and `skyfusion replace` with the half-precision model on one photo with real
+  trees, checked by eye. The sky changed in the open and in the larger gaps between leaves. The thinnest dark twigs and
+  an overhead wire in front of the sky were partly lost.
 
-Not measured: where the new sky is placed, real trees (the labelled set outlines a tree as one solid shape), and
+Not measured: where the new sky is placed, real trees beyond that one look (the labelled set outlines a tree as one solid
+shape), and
 whether the new sky's light suits the photo. What the network was trained on is not documented, so the test pictures
 are held out from my settings, not necessarily from its training.
 

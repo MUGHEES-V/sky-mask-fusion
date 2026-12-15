@@ -1,0 +1,33 @@
+[project]
+name = "skyfusion"
+version = "0.1.0"
+description = "Sky masks for replacing the sky in exterior photos: a coarse network, a per-photo colour refinement trusted only where the network agrees, and edges cleaned of the old sky."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Mughees Ul Haq" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "opencv-python-headless>=4.8", "pillow>=10", "onnxruntime>=1.17"]
+
+[project.optional-dependencies]
+convert = ["onnx>=1.15", "onnxconverter-common>=1.14"]
+dev = ["pytest>=8", "onnx>=1.15", "onnxconverter-common>=1.14"]
+
+[project.scripts]
+skyfusion = "skyfusion.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/MUGHEES-V/sky-mask-fusion"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["skyfusion"]
+
+[tool.setuptools.package-data]
+skyfusion = ["frozen.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests", "tools"]

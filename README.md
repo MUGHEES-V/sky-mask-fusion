@@ -125,7 +125,8 @@ pictures are here.
 
 ## What was run, December 2026
 
-- 59 tests, and 41 of 41 deliberate mistakes caught, on Windows with Python 3.12.
+- 59 tests, and 41 of 41 deliberate mistakes caught, on Windows with Python 3.12 and on
+  GitHub's Linux machines with Python 3.11 and 3.13.
 - Tuning: 162 settings on 100 labelled pictures and 6 drawings (`results/tuning.json`).
 - The held-out run, once (`results/heldout.json`).
 - `tools/fetch_model.py`, a clean install, and `skyfusion replace` with the half-precision model on one photo with real

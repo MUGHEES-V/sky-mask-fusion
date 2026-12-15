@@ -77,7 +77,7 @@ skyfusion mask    photo.jpg --model weights/skyseg.onnx --out mask.png
 skyfusion replace photo.jpg --model weights/skyseg.onnx --sky sky.jpg --out new.png
 ```
 
-`replace` stops with exit code 1 when less than 0.5 per cent of the photo is sky. For the half-precision model:
+`sky.jpg` has to be a picture of nothing but sky; a field at its foot would end up behind the house. `replace` stops with exit code 1 when less than 0.5 per cent of the photo is sky. For the half-precision model:
 
 ```
 pip install -e ".[convert]"
@@ -93,7 +93,7 @@ masks = sky_mask(photo, SkyModel("weights/skyseg.onnx"), SETTINGS)     # RGB, ui
 new = replace_sky(photo, masks.alpha, sky)
 ```
 
-`SETTINGS` are the frozen ones the results were made with; the command line uses them too. The steps after the network take 1.4 to 2.2 s for photos of 12 to 19 megapixels on a desktop processor.
+`SETTINGS` are the frozen ones the results were made with; the command line uses them too. The steps after the network take 1.4 to 2.2 s for photos of 12 to 19 megapixels on an ordinary PC processor.
 
 ## How it works
 
@@ -126,6 +126,7 @@ pictures are here.
 - 59 tests, and 41 of 41 deliberate mistakes caught, on Windows with Python 3.12.
 - Tuning: 162 settings on 100 labelled pictures and 6 drawings (`results/tuning.json`).
 - The held-out run, once (`results/heldout.json`).
+- A clean install and `skyfusion replace` on a photo with trees, with the half-precision model.
 
 Not measured: where the new sky is placed, real trees (the labelled set outlines a tree as one solid shape), and
 whether the new sky's light suits the photo. What the network was trained on is not documented, so the test pictures

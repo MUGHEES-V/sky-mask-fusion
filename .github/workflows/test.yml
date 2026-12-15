@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths-ignore: ["**.md", "media/**", "LICENSE"]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read

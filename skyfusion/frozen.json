@@ -1,0 +1,10 @@
+{
+ "settings": {
+  "agree": 0.02,
+  "grow": 0.015,
+  "position": true,
+  "levels": 0.1,
+  "guided": 0.001,
+  "rule": true
+ }
+}

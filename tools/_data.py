@@ -7,7 +7,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.append(str(Path(__file__).resolve().parent.parent))      # last, so that an installed or copied package wins
 
 from skyfusion.score import BUILDING, OTHER, SKY, UNLABELLED, VEGETATION, WINDOW  # noqa: E402
 

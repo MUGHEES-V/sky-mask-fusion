@@ -1,0 +1,3281 @@
+{
+ "coarse_alone": {
+  "branch_error": 0.21295675883690515,
+  "pictures": 100,
+  "iou": 0.8961516474230355,
+  "sky_missed": 0.054213984858500486,
+  "window_as_sky": 0.0020409596340499186,
+  "building_as_sky": 0.00366706716278912,
+  "vegetation_as_sky": 0.06361116206565548,
+  "pictures_with_windows": 98,
+  "pictures_with_visible_window_error": 1
+ },
+ "settings_tried": 162,
+ "settings_allowed": 162,
+ "chosen": {
+  "settings": {
+   "agree": 0.02,
+   "grow": 0.015,
+   "position": true,
+   "levels": 0.1,
+   "guided": 0.001,
+   "rule": true
+  },
+  "branch_error": 0.018230340133110683,
+  "pictures": 100,
+  "iou": 0.8922646238400668,
+  "sky_missed": 0.053354978302720846,
+  "window_as_sky": 0.002465019611634017,
+  "building_as_sky": 0.004626830798948366,
+  "vegetation_as_sky": 0.06666953976627703,
+  "pictures_with_windows": 98,
+  "pictures_with_visible_window_error": 1,
+  "allowed": true
+ },
+ "check_first_drawn_photo": {
+  "in_pieces": 0.024167660623788834,
+  "whole_photo": 0.02266627363860607
+ },
+ "all": [
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.018230340133110683,
+   "pictures": 100,
+   "iou": 0.8922646238400668,
+   "sky_missed": 0.053354978302720846,
+   "window_as_sky": 0.002465019611634017,
+   "building_as_sky": 0.004626830798948366,
+   "vegetation_as_sky": 0.06666953976627703,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.01852272575100263,
+   "pictures": 100,
+   "iou": 0.8937881168536196,
+   "sky_missed": 0.058012638357274326,
+   "window_as_sky": 0.002335521726006185,
+   "building_as_sky": 0.004159065508748436,
+   "vegetation_as_sky": 0.056952937891690036,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.01855481757471959,
+   "pictures": 100,
+   "iou": 0.8940629598180593,
+   "sky_missed": 0.0579088236245634,
+   "window_as_sky": 0.0022972195344824597,
+   "building_as_sky": 0.004055065311114403,
+   "vegetation_as_sky": 0.05726087523454438,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.01894724431137244,
+   "pictures": 100,
+   "iou": 0.8942611022164906,
+   "sky_missed": 0.057794385988970576,
+   "window_as_sky": 0.002265301041546022,
+   "building_as_sky": 0.003972874863663819,
+   "vegetation_as_sky": 0.057628852992333245,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.018973502951363724,
+   "pictures": 100,
+   "iou": 0.8925480907120075,
+   "sky_missed": 0.053329628193570566,
+   "window_as_sky": 0.002434013075638621,
+   "building_as_sky": 0.004558439730471876,
+   "vegetation_as_sky": 0.06658703023900506,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.020410157274454832,
+   "pictures": 100,
+   "iou": 0.8932767629969307,
+   "sky_missed": 0.05337887983420542,
+   "window_as_sky": 0.002319106501067446,
+   "building_as_sky": 0.004314157065608508,
+   "vegetation_as_sky": 0.0665645611266676,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.020648769413431484,
+   "pictures": 100,
+   "iou": 0.8947047725455312,
+   "sky_missed": 0.05807734149301036,
+   "window_as_sky": 0.0022169673236708456,
+   "building_as_sky": 0.003918148546073872,
+   "vegetation_as_sky": 0.05689547589948277,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.020662835023055475,
+   "pictures": 100,
+   "iou": 0.8948777325636198,
+   "sky_missed": 0.057970871034578986,
+   "window_as_sky": 0.002197816227908983,
+   "building_as_sky": 0.003842891445132222,
+   "vegetation_as_sky": 0.05721520031766168,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.021025632042437792,
+   "pictures": 100,
+   "iou": 0.8949992397132515,
+   "sky_missed": 0.05785160480676699,
+   "window_as_sky": 0.0021704575196777507,
+   "building_as_sky": 0.003780827896770683,
+   "vegetation_as_sky": 0.057594596804671216,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.021144754563768704,
+   "pictures": 100,
+   "iou": 0.8934785590813034,
+   "sky_missed": 0.05335183971777846,
+   "window_as_sky": 0.002307251060833912,
+   "building_as_sky": 0.004268854714147211,
+   "vegetation_as_sky": 0.06649973221238246,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.021202981782456238,
+   "pictures": 100,
+   "iou": 0.8945097880173688,
+   "sky_missed": 0.057466283147681985,
+   "window_as_sky": 0.0023346097690651437,
+   "building_as_sky": 0.004156372946997393,
+   "vegetation_as_sky": 0.05660521916961528,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.02143036015331745,
+   "pictures": 100,
+   "iou": 0.8947136967685901,
+   "sky_missed": 0.0573890256721763,
+   "window_as_sky": 0.0022880999650720492,
+   "building_as_sky": 0.004056815476252582,
+   "vegetation_as_sky": 0.056979090465066426,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.021552239234248798,
+   "pictures": 100,
+   "iou": 0.8928745870206121,
+   "sky_missed": 0.05332673103823904,
+   "window_as_sky": 0.0023957108841148956,
+   "building_as_sky": 0.004471402671869414,
+   "vegetation_as_sky": 0.06649236529030461,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.022244992355505627,
+   "pictures": 100,
+   "iou": 0.8948838145258715,
+   "sky_missed": 0.05733446258010033,
+   "window_as_sky": 0.002223351022258133,
+   "building_as_sky": 0.003960960277915454,
+   "vegetation_as_sky": 0.0573820611027251,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.022347430077691872,
+   "pictures": 100,
+   "iou": 0.8927064168820374,
+   "sky_missed": 0.052985832427569934,
+   "window_as_sky": 0.0024686674393981814,
+   "building_as_sky": 0.004619291626045446,
+   "vegetation_as_sky": 0.06654098697601846,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.022531424649059772,
+   "pictures": 100,
+   "iou": 0.8939133349370174,
+   "sky_missed": 0.053483177426138284,
+   "window_as_sky": 0.0022178792806118864,
+   "building_as_sky": 0.004117398115651047,
+   "vegetation_as_sky": 0.06635276211692927,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.022725502029061317,
+   "pictures": 100,
+   "iou": 0.8954176541521671,
+   "sky_missed": 0.05809665586188684,
+   "window_as_sky": 0.0021266835865077793,
+   "building_as_sky": 0.003692107987073819,
+   "vegetation_as_sky": 0.05712753394493521,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.022728549782186747,
+   "pictures": 100,
+   "iou": 0.8952935541271226,
+   "sky_missed": 0.05821833638580842,
+   "window_as_sky": 0.0021376270698002723,
+   "building_as_sky": 0.0037517482298594193,
+   "vegetation_as_sky": 0.05679160229818501,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.022972356528043747,
+   "pictures": 100,
+   "iou": 0.893258546003253,
+   "sky_missed": 0.053438512948111416,
+   "window_as_sky": 0.002160425993326299,
+   "building_as_sky": 0.004324725370481351,
+   "vegetation_as_sky": 0.0665037840195253,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.023061891707281273,
+   "pictures": 100,
+   "iou": 0.8954831368668236,
+   "sky_missed": 0.05796507672391604,
+   "window_as_sky": 0.002108444447686958,
+   "building_as_sky": 0.003647949974356715,
+   "vegetation_as_sky": 0.05751208727739924,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.02310680504888296,
+   "pictures": 100,
+   "iou": 0.8929542753296398,
+   "sky_missed": 0.05298655671640273,
+   "window_as_sky": 0.0024194217645819634,
+   "building_as_sky": 0.004546188574504631,
+   "vegetation_as_sky": 0.06651041424939536,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.023165610153228045,
+   "pictures": 100,
+   "iou": 0.8952965453870335,
+   "sky_missed": 0.05812635170403435,
+   "window_as_sky": 0.002068318342281151,
+   "building_as_sky": 0.003806811117668247,
+   "vegetation_as_sky": 0.05712458717610406,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.023168116963158052,
+   "pictures": 100,
+   "iou": 0.8952312626254976,
+   "sky_missed": 0.05824344506534773,
+   "window_as_sky": 0.0020792618255736435,
+   "building_as_sky": 0.003848478510765636,
+   "vegetation_as_sky": 0.05679933756636676,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.023174942781527836,
+   "pictures": 100,
+   "iou": 0.895346055565864,
+   "sky_missed": 0.057533642009138575,
+   "window_as_sky": 0.0022197031944939686,
+   "building_as_sky": 0.003935919453630755,
+   "vegetation_as_sky": 0.05657906659623889,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.023261222677926224,
+   "pictures": 100,
+   "iou": 0.8940660824194494,
+   "sky_missed": 0.05345203300632495,
+   "window_as_sky": 0.002208759711201476,
+   "building_as_sky": 0.004085154688682308,
+   "vegetation_as_sky": 0.06631150735329328,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.023387611533204716,
+   "pictures": 100,
+   "iou": 0.8954652100804099,
+   "sky_missed": 0.057450590222969944,
+   "window_as_sky": 0.0021814010029702438,
+   "building_as_sky": 0.0038618740054770745,
+   "vegetation_as_sky": 0.05695662135272896,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.023498941368112963,
+   "pictures": 100,
+   "iou": 0.8953791685895175,
+   "sky_missed": 0.057995979714118406,
+   "window_as_sky": 0.002058286815929699,
+   "building_as_sky": 0.0037528925686036124,
+   "vegetation_as_sky": 0.05751466570012649,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.023694559776534636,
+   "pictures": 100,
+   "iou": 0.8937164175634519,
+   "sky_missed": 0.05334580397750455,
+   "window_as_sky": 0.00227168474013331,
+   "building_as_sky": 0.004208675959011402,
+   "vegetation_as_sky": 0.06642385291498057,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.023700641312946875,
+   "pictures": 100,
+   "iou": 0.8934754490166481,
+   "sky_missed": 0.05340302279530096,
+   "window_as_sky": 0.0021531303377979706,
+   "building_as_sky": 0.004276595829181459,
+   "vegetation_as_sky": 0.06643821841303238,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.02417892465988795,
+   "pictures": 100,
+   "iou": 0.8955549494874889,
+   "sky_missed": 0.05739288854595159,
+   "window_as_sky": 0.0021376270698002723,
+   "building_as_sky": 0.003790521119074437,
+   "vegetation_as_sky": 0.05736106537480321,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.024343607636789482,
+   "pictures": 100,
+   "iou": 0.8936593305595287,
+   "sky_missed": 0.0530135968328298,
+   "window_as_sky": 0.0023227543288316097,
+   "building_as_sky": 0.00431960950315437,
+   "vegetation_as_sky": 0.06646658106303212,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.025040379725396633,
+   "pictures": 100,
+   "iou": 0.8959267667319333,
+   "sky_missed": 0.057677051198046114,
+   "window_as_sky": 0.002144922725328601,
+   "building_as_sky": 0.0037704615340291674,
+   "vegetation_as_sky": 0.05648624337805792,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.025095505950351555,
+   "pictures": 100,
+   "iou": 0.8938167457960047,
+   "sky_missed": 0.0530135968328298,
+   "window_as_sky": 0.002287188008131008,
+   "building_as_sky": 0.0042730281848613275,
+   "vegetation_as_sky": 0.06645111052666863,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.02523945240924756,
+   "pictures": 100,
+   "iou": 0.89597097763414,
+   "sky_missed": 0.05759810371526375,
+   "window_as_sky": 0.002119387930979451,
+   "building_as_sky": 0.003714590877695027,
+   "vegetation_as_sky": 0.056875585209872556,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.025713225205739338,
+   "pictures": 100,
+   "iou": 0.8958429160457987,
+   "sky_missed": 0.05769733128536647,
+   "window_as_sky": 0.002093853136630301,
+   "building_as_sky": 0.003871297971605725,
+   "vegetation_as_sky": 0.056501713914421416,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.025786002321789663,
+   "pictures": 100,
+   "iou": 0.8942417084744031,
+   "sky_missed": 0.05343320149667041,
+   "window_as_sky": 0.0021823129599112846,
+   "building_as_sky": 0.0040451701466793204,
+   "vegetation_as_sky": 0.06625625543770935,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.02580290411909421,
+   "pictures": 100,
+   "iou": 0.8932869388256123,
+   "sky_missed": 0.053002973929947794,
+   "window_as_sky": 0.0023628804342374172,
+   "building_as_sky": 0.0044544395328378434,
+   "vegetation_as_sky": 0.06640469891757814,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.025911590394874413,
+   "pictures": 100,
+   "iou": 0.8958521671416286,
+   "sky_missed": 0.05760389802592669,
+   "window_as_sky": 0.002072878126986356,
+   "building_as_sky": 0.0038303710329898725,
+   "vegetation_as_sky": 0.05688700393909323,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.02601034753024578,
+   "pictures": 100,
+   "iou": 0.8959980132257286,
+   "sky_missed": 0.057532676290694806,
+   "window_as_sky": 0.0020902053088661366,
+   "building_as_sky": 0.0036622205516372423,
+   "vegetation_as_sky": 0.05728113427025849,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.02620857705672582,
+   "pictures": 100,
+   "iou": 0.8942683042505919,
+   "sky_missed": 0.05312610303153509,
+   "window_as_sky": 0.002235206462491667,
+   "building_as_sky": 0.004126687453692145,
+   "vegetation_as_sky": 0.0662647273980989,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.02623239066451788,
+   "pictures": 100,
+   "iou": 0.8937247598014086,
+   "sky_missed": 0.053388537018643656,
+   "window_as_sky": 0.0021275955434488206,
+   "building_as_sky": 0.004213791826338383,
+   "vegetation_as_sky": 0.0663660225766694,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.026678020755449932,
+   "pictures": 100,
+   "iou": 0.8959029580312534,
+   "sky_missed": 0.05752905484653048,
+   "window_as_sky": 0.002046431375696165,
+   "building_as_sky": 0.0037675670301467964,
+   "vegetation_as_sky": 0.05730470842090762,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.026922171004116535,
+   "pictures": 100,
+   "iou": 0.893649311948606,
+   "sky_missed": 0.053060675606966146,
+   "window_as_sky": 0.002180489046029203,
+   "building_as_sky": 0.004328158386713931,
+   "vegetation_as_sky": 0.06641501260848713,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.026955139512817066,
+   "pictures": 100,
+   "iou": 0.8943647743323742,
+   "sky_missed": 0.053128034468422736,
+   "window_as_sky": 0.002208759711201476,
+   "building_as_sky": 0.0040951171671611665,
+   "vegetation_as_sky": 0.06627062093576118,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.027668645915885765,
+   "pictures": 100,
+   "iou": 0.8938181700510848,
+   "sky_missed": 0.053052225570582645,
+   "window_as_sky": 0.002150394466974847,
+   "building_as_sky": 0.0042806346718080234,
+   "vegetation_as_sky": 0.06639622695718861,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.02775550416360299,
+   "pictures": 100,
+   "iou": 0.8940433911202356,
+   "sky_missed": 0.053026875461432366,
+   "window_as_sky": 0.0022333825486095847,
+   "building_as_sky": 0.004215541991476561,
+   "vegetation_as_sky": 0.06635497219355262,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.029577150009572506,
+   "pictures": 100,
+   "iou": 0.8945467708339986,
+   "sky_missed": 0.05313793308247183,
+   "window_as_sky": 0.0021631618641494224,
+   "building_as_sky": 0.0040519015510569285,
+   "vegetation_as_sky": 0.06618000779420356,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.030309834517538548,
+   "pictures": 100,
+   "iou": 0.8940593355252721,
+   "sky_missed": 0.05305898559968947,
+   "window_as_sky": 0.0021139161893332045,
+   "building_as_sky": 0.004218234553227604,
+   "vegetation_as_sky": 0.0663048771234232,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03124367833758394,
+   "pictures": 100,
+   "iou": 0.8960795141567229,
+   "sky_missed": 0.058198297728099035,
+   "window_as_sky": 0.0020546389881655348,
+   "building_as_sky": 0.0035864249383453844,
+   "vegetation_as_sky": 0.057007453115066165,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03127873487149676,
+   "pictures": 100,
+   "iou": 0.8942196800764955,
+   "sky_missed": 0.053523013311945866,
+   "window_as_sky": 0.002143098811446519,
+   "building_as_sky": 0.004022956512233217,
+   "vegetation_as_sky": 0.06628019793446238,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.031300559639930725,
+   "pictures": 100,
+   "iou": 0.8960801850608273,
+   "sky_missed": 0.05832891114762595,
+   "window_as_sky": 0.002065582471458028,
+   "building_as_sky": 0.0036058786969966694,
+   "vegetation_as_sky": 0.05666525958454979,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.031488802284002304,
+   "pictures": 100,
+   "iou": 0.8960840426460388,
+   "sky_missed": 0.058054647109580526,
+   "window_as_sky": 0.0020491672465192882,
+   "building_as_sky": 0.0035584222961345382,
+   "vegetation_as_sky": 0.05741116044493263,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03199032864843806,
+   "pictures": 100,
+   "iou": 0.8943655722450361,
+   "sky_missed": 0.05347979741158482,
+   "window_as_sky": 0.002136715112859231,
+   "building_as_sky": 0.003997040605379428,
+   "vegetation_as_sky": 0.06623489136368357,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.033112991290787853,
+   "pictures": 100,
+   "iou": 0.896638204653097,
+   "sky_missed": 0.05777410590165022,
+   "window_as_sky": 0.002082909653337808,
+   "building_as_sky": 0.0036412858840228837,
+   "vegetation_as_sky": 0.05640999573455212,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.03326510855307182,
+   "pictures": 100,
+   "iou": 0.8965843983830265,
+   "sky_missed": 0.05767198117621608,
+   "window_as_sky": 0.0020637585575759457,
+   "building_as_sky": 0.003620822414714958,
+   "vegetation_as_sky": 0.0568074411806524,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.033957514291008316,
+   "pictures": 100,
+   "iou": 0.8965448496131979,
+   "sky_missed": 0.05758627366432689,
+   "window_as_sky": 0.002046431375696165,
+   "building_as_sky": 0.0035870307647393692,
+   "vegetation_as_sky": 0.057233617622856316,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.03434884424010912,
+   "pictures": 100,
+   "iou": 0.894543444017304,
+   "sky_missed": 0.05314879741496492,
+   "window_as_sky": 0.0021668096919135868,
+   "building_as_sky": 0.004038775312520594,
+   "vegetation_as_sky": 0.06623783813251471,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03445479522148768,
+   "pictures": 100,
+   "iou": 0.8945261769712014,
+   "sky_missed": 0.05345517159126745,
+   "window_as_sky": 0.0021184759740384097,
+   "building_as_sky": 0.003961094906003006,
+   "vegetation_as_sky": 0.06619105817732034,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.035074502850572266,
+   "pictures": 100,
+   "iou": 0.894635872427778,
+   "sky_missed": 0.05313455306791848,
+   "window_as_sky": 0.002144922725328601,
+   "building_as_sky": 0.004013263289929462,
+   "vegetation_as_sky": 0.06624373167017701,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03596937035520872,
+   "pictures": 100,
+   "iou": 0.8960306869485135,
+   "sky_missed": 0.05829655957975799,
+   "window_as_sky": 0.0019752987342949615,
+   "building_as_sky": 0.0036389298924907215,
+   "vegetation_as_sky": 0.05689473920727498,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03604950290173292,
+   "pictures": 100,
+   "iou": 0.8960096162903487,
+   "sky_missed": 0.05842838014733964,
+   "window_as_sky": 0.0019725628634718385,
+   "building_as_sky": 0.00366706716278912,
+   "vegetation_as_sky": 0.056548862215719684,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03614492497096459,
+   "pictures": 100,
+   "iou": 0.8938166707065381,
+   "sky_missed": 0.05364638384314413,
+   "window_as_sky": 0.0020400476771088778,
+   "building_as_sky": 0.004131197494625142,
+   "vegetation_as_sky": 0.06624704678511203,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.036175453724960484,
+   "pictures": 100,
+   "iou": 0.8960541904530465,
+   "sky_missed": 0.05815049466512989,
+   "window_as_sky": 0.001978946562059126,
+   "building_as_sky": 0.0036013013420198967,
+   "vegetation_as_sky": 0.05731207534298548,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03684665666272243,
+   "pictures": 100,
+   "iou": 0.8939978019406688,
+   "sky_missed": 0.053600512217062635,
+   "window_as_sky": 0.002046431375696165,
+   "building_as_sky": 0.004094982539073614,
+   "vegetation_as_sky": 0.0661936366000476,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.03761339746415615,
+   "pictures": 100,
+   "iou": 0.8948002444882345,
+   "sky_missed": 0.053127793038811766,
+   "window_as_sky": 0.0021111803185100814,
+   "building_as_sky": 0.003977115648421711,
+   "vegetation_as_sky": 0.06617006244939845,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.03787657121817271,
+   "pictures": 100,
+   "iou": 0.8965811017315406,
+   "sky_missed": 0.0578813006489145,
+   "window_as_sky": 0.001995361786997865,
+   "building_as_sky": 0.003691502160679834,
+   "vegetation_as_sky": 0.05631238401702054,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.03800479508936405,
+   "pictures": 100,
+   "iou": 0.8965422579101562,
+   "sky_missed": 0.05777579590892701,
+   "window_as_sky": 0.001994449830056824,
+   "building_as_sky": 0.003664576543169405,
+   "vegetation_as_sky": 0.056716091346886995,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.038515607826411724,
+   "pictures": 100,
+   "iou": 0.8965028071839449,
+   "sky_missed": 0.05845662741182145,
+   "window_as_sky": 0.002018160710523892,
+   "building_as_sky": 0.003445334702590736,
+   "vegetation_as_sky": 0.05670135750273129,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03861322967956463,
+   "pictures": 100,
+   "iou": 0.8965556488049389,
+   "sky_missed": 0.058604382333726224,
+   "window_as_sky": 0.002018160710523892,
+   "building_as_sky": 0.0034495754873486283,
+   "vegetation_as_sky": 0.056328222899487926,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.038659317108492054,
+   "pictures": 100,
+   "iou": 0.8965157253015845,
+   "sky_missed": 0.057685501234429615,
+   "window_as_sky": 0.001995361786997865,
+   "building_as_sky": 0.0036214955551527182,
+   "vegetation_as_sky": 0.05716584193974005,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03869554897149404,
+   "pictures": 100,
+   "iou": 0.8964429996952482,
+   "sky_missed": 0.05830452675691944,
+   "window_as_sky": 0.002019072667464933,
+   "building_as_sky": 0.003436112678593414,
+   "vegetation_as_sky": 0.0571227454455846,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03874002552280823,
+   "pictures": 100,
+   "iou": 0.8949385224656417,
+   "sky_missed": 0.053853289019732964,
+   "window_as_sky": 0.002096589007453424,
+   "building_as_sky": 0.003806811117668247,
+   "vegetation_as_sky": 0.06562159510070215,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.03925078921020031,
+   "pictures": 100,
+   "iou": 0.8941738834794938,
+   "sky_missed": 0.053262993620946775,
+   "window_as_sky": 0.002071054213104274,
+   "building_as_sky": 0.0041391405517907185,
+   "vegetation_as_sky": 0.06619989848381377,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03929178571949402,
+   "pictures": 100,
+   "iou": 0.8942005844124739,
+   "sky_missed": 0.05357733497441086,
+   "window_as_sky": 0.0020491672465192882,
+   "building_as_sky": 0.004044564320285336,
+   "vegetation_as_sky": 0.06614169979939871,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.03943883844961723,
+   "pictures": 100,
+   "iou": 0.8950055356519737,
+   "sky_missed": 0.05380621024559673,
+   "window_as_sky": 0.002094765093571342,
+   "building_as_sky": 0.0037979929779335814,
+   "vegetation_as_sky": 0.06563006706109167,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.0395577826226751,
+   "pictures": 100,
+   "iou": 0.8970583941219844,
+   "sky_missed": 0.058031228437317894,
+   "window_as_sky": 0.002044607461814083,
+   "building_as_sky": 0.0034958875494665665,
+   "vegetation_as_sky": 0.056141103078710404,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.039674652740359306,
+   "pictures": 100,
+   "iou": 0.8969664607129895,
+   "sky_missed": 0.0579172736609469,
+   "window_as_sky": 0.0020363998493447134,
+   "building_as_sky": 0.0034891561450889593,
+   "vegetation_as_sky": 0.05654444206247297,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.039962059197326504,
+   "pictures": 100,
+   "iou": 0.8943058652675615,
+   "sky_missed": 0.0532482664146785,
+   "window_as_sky": 0.002061022686752822,
+   "building_as_sky": 0.004101983199626326,
+   "vegetation_as_sky": 0.06619400494615148,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.04031036018083493,
+   "pictures": 100,
+   "iou": 0.8968726342743913,
+   "sky_missed": 0.057827220416060476,
+   "window_as_sky": 0.002031840064639508,
+   "building_as_sky": 0.0034715871796634043,
+   "vegetation_as_sky": 0.056979090465066426,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.040864950977265835,
+   "pictures": 100,
+   "iou": 0.8951946120910114,
+   "sky_missed": 0.053455895880100246,
+   "window_as_sky": 0.002124859672625697,
+   "building_as_sky": 0.0038381121480241206,
+   "vegetation_as_sky": 0.06565474625005249,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.04156578114877144,
+   "pictures": 100,
+   "iou": 0.8952487662840009,
+   "sky_missed": 0.05342716575639661,
+   "window_as_sky": 0.0021139161893332045,
+   "building_as_sky": 0.003826197562275756,
+   "vegetation_as_sky": 0.06567574197797438,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04172159234682719,
+   "pictures": 100,
+   "iou": 0.8923700154914876,
+   "sky_missed": 0.053609203683056994,
+   "window_as_sky": 0.00242489350622821,
+   "building_as_sky": 0.004549150392430778,
+   "vegetation_as_sky": 0.06648499836822676,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.0418538274243474,
+   "pictures": 100,
+   "iou": 0.8950785198265331,
+   "sky_missed": 0.053769030085509595,
+   "window_as_sky": 0.0020911172658071775,
+   "building_as_sky": 0.0037882997556298267,
+   "vegetation_as_sky": 0.06561643825524764,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.042482681261996426,
+   "pictures": 100,
+   "iou": 0.894504176014179,
+   "sky_missed": 0.05323981637829511,
+   "window_as_sky": 0.0020528150742834526,
+   "building_as_sky": 0.00405392097237021,
+   "vegetation_as_sky": 0.06611665226433401,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04327526750663916,
+   "pictures": 100,
+   "iou": 0.8934314413504862,
+   "sky_missed": 0.05823475359935337,
+   "window_as_sky": 0.002296307577541419,
+   "building_as_sky": 0.00404261221301583,
+   "vegetation_as_sky": 0.05795520764038223,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04357611139615377,
+   "pictures": 100,
+   "iou": 0.8933371164728378,
+   "sky_missed": 0.05362851805193347,
+   "window_as_sky": 0.002277156481779556,
+   "building_as_sky": 0.004254045624516475,
+   "vegetation_as_sky": 0.06637486288316283,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.04401447313527266,
+   "pictures": 100,
+   "iou": 0.8953358523381483,
+   "sky_missed": 0.05343754722966765,
+   "window_as_sky": 0.002093853136630301,
+   "building_as_sky": 0.0038066764895806947,
+   "vegetation_as_sky": 0.06561606990914375,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04474847267071406,
+   "pictures": 100,
+   "iou": 0.8921055057198811,
+   "sky_missed": 0.053642038110146895,
+   "window_as_sky": 0.0024458685158721544,
+   "building_as_sky": 0.004614646957024897,
+   "vegetation_as_sky": 0.06654135532212235,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.0450838686277469,
+   "pictures": 100,
+   "iou": 0.8942890243278929,
+   "sky_missed": 0.058292213846760754,
+   "window_as_sky": 0.002187784701557531,
+   "building_as_sky": 0.003817110166365986,
+   "vegetation_as_sky": 0.057882643457915356,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04542623025675615,
+   "pictures": 100,
+   "iou": 0.8939258340893883,
+   "sky_missed": 0.05371446699343363,
+   "window_as_sky": 0.002185960787675449,
+   "building_as_sky": 0.004075394152334777,
+   "vegetation_as_sky": 0.0661781660636841,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.045861050486564636,
+   "pictures": 100,
+   "iou": 0.893304486709069,
+   "sky_missed": 0.05368163256634362,
+   "window_as_sky": 0.0021230357587436154,
+   "building_as_sky": 0.0042712107056793736,
+   "vegetation_as_sky": 0.06631334908381274,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04651883182426294,
+   "pictures": 100,
+   "iou": 0.8932915489448091,
+   "sky_missed": 0.058349432664557166,
+   "window_as_sky": 0.002309986931657035,
+   "building_as_sky": 0.0040885203908711115,
+   "vegetation_as_sky": 0.05770399559752737,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.046581290662288666,
+   "pictures": 100,
+   "iou": 0.8931507985498023,
+   "sky_missed": 0.05366352534552199,
+   "window_as_sky": 0.0022899238789541314,
+   "building_as_sky": 0.0042956457035700875,
+   "vegetation_as_sky": 0.06641906441562996,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04688455971578757,
+   "pictures": 100,
+   "iou": 0.8948093073539439,
+   "sky_missed": 0.05841123864496178,
+   "window_as_sky": 0.00211026836156904,
+   "building_as_sky": 0.0036777027817057393,
+   "vegetation_as_sky": 0.05776919285791638,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04696044139564037,
+   "pictures": 100,
+   "iou": 0.8918726252503734,
+   "sky_missed": 0.05366255962707811,
+   "window_as_sky": 0.002475051137985469,
+   "building_as_sky": 0.004666613398820026,
+   "vegetation_as_sky": 0.06663233680978387,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04731865661839644,
+   "pictures": 100,
+   "iou": 0.8946783551542344,
+   "sky_missed": 0.05843779590216691,
+   "window_as_sky": 0.0020500792034603295,
+   "building_as_sky": 0.0037946272757447778,
+   "vegetation_as_sky": 0.05778134827934484,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.048298840100566544,
+   "pictures": 100,
+   "iou": 0.8942114015673217,
+   "sky_missed": 0.058409790067296075,
+   "window_as_sky": 0.0021905205723806546,
+   "building_as_sky": 0.003849353593334725,
+   "vegetation_as_sky": 0.05762001268583982,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04841503935555617,
+   "pictures": 100,
+   "iou": 0.8937898711580361,
+   "sky_missed": 0.053759131471460386,
+   "window_as_sky": 0.0021914325293216955,
+   "building_as_sky": 0.0041013773732323415,
+   "vegetation_as_sky": 0.06620284525264492,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.048469858864943184,
+   "pictures": 100,
+   "iou": 0.8929250650846386,
+   "sky_missed": 0.058484391817081316,
+   "window_as_sky": 0.002336433682947226,
+   "building_as_sky": 0.004208474016880073,
+   "vegetation_as_sky": 0.0574328928650623,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04877385310828686,
+   "pictures": 100,
+   "iou": 0.8929823154495135,
+   "sky_missed": 0.05368573686972988,
+   "window_as_sky": 0.0023081630177749527,
+   "building_as_sky": 0.0043293700395019,
+   "vegetation_as_sky": 0.06649383867472018,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.04883467157681783,
+   "pictures": 100,
+   "iou": 0.8931017125919796,
+   "sky_missed": 0.05372243417059508,
+   "window_as_sky": 0.0021285075003898615,
+   "building_as_sky": 0.004317522767797312,
+   "vegetation_as_sky": 0.06635497219355262,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.050072347124417625,
+   "pictures": 100,
+   "iou": 0.8947615990410637,
+   "sky_missed": 0.05854136920526687,
+   "window_as_sky": 0.002108444447686958,
+   "building_as_sky": 0.0037011280689398128,
+   "vegetation_as_sky": 0.057491091549477354,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.0502373892813921,
+   "pictures": 100,
+   "iou": 0.8939412626400405,
+   "sky_missed": 0.05854812923437358,
+   "window_as_sky": 0.0022051118834373116,
+   "building_as_sky": 0.003941910403526825,
+   "vegetation_as_sky": 0.05734006964688133,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.050507610042889915,
+   "pictures": 100,
+   "iou": 0.8945983576826959,
+   "sky_missed": 0.05856647788480618,
+   "window_as_sky": 0.002045519418755124,
+   "building_as_sky": 0.003828216983589038,
+   "vegetation_as_sky": 0.05751613908454206,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.05058628631134828,
+   "pictures": 100,
+   "iou": 0.8936654833807924,
+   "sky_missed": 0.05379027589127361,
+   "window_as_sky": 0.0022032879695552295,
+   "building_as_sky": 0.004121369644233835,
+   "vegetation_as_sky": 0.06625993889874829,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.05100670953591665,
+   "pictures": 100,
+   "iou": 0.8929207299916958,
+   "sky_missed": 0.053751647153520765,
+   "window_as_sky": 0.0021394509836823545,
+   "building_as_sky": 0.004354208921655271,
+   "vegetation_as_sky": 0.06642753637601949,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.02,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.051998211070895195,
+   "pictures": 100,
+   "iou": 0.8945633983395045,
+   "sky_missed": 0.05868598554222915,
+   "window_as_sky": 0.0021166520601563275,
+   "building_as_sky": 0.003771538558729585,
+   "vegetation_as_sky": 0.057199729781298184,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.052433538561065994,
+   "pictures": 100,
+   "iou": 0.8944882532878428,
+   "sky_missed": 0.0587108527921576,
+   "window_as_sky": 0.0020500792034603295,
+   "building_as_sky": 0.0038698843766864274,
+   "vegetation_as_sky": 0.05723103920012907,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.05326212445894877,
+   "pictures": 100,
+   "iou": 0.8942448428187108,
+   "sky_missed": 0.053750922864687856,
+   "window_as_sky": 0.0021139161893332045,
+   "building_as_sky": 0.003983847052799318,
+   "vegetation_as_sky": 0.06607171403965909,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.054520161201556526,
+   "pictures": 100,
+   "iou": 0.8954917712804507,
+   "sky_missed": 0.058511190503897414,
+   "window_as_sky": 0.002043695504873042,
+   "building_as_sky": 0.0035717504768022004,
+   "vegetation_as_sky": 0.05761706591700868,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.054822057485580444,
+   "pictures": 100,
+   "iou": 0.897211551797542,
+   "sky_missed": 0.058232580732854755,
+   "window_as_sky": 0.0019752987342949615,
+   "building_as_sky": 0.0034436518514963338,
+   "vegetation_as_sky": 0.05603759782351654,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.05487527636190256,
+   "pictures": 100,
+   "iou": 0.8971002415392285,
+   "sky_missed": 0.05811355593465373,
+   "window_as_sky": 0.0019762106912360024,
+   "building_as_sky": 0.003439074496519561,
+   "vegetation_as_sky": 0.05646377426572046,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.05505358738203844,
+   "pictures": 100,
+   "iou": 0.8966750098425559,
+   "sky_missed": 0.058627559576378,
+   "window_as_sky": 0.001955235681592058,
+   "building_as_sky": 0.003399359210691678,
+   "vegetation_as_sky": 0.05657538313519996,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.05512196042885383,
+   "pictures": 100,
+   "iou": 0.8965973009969179,
+   "sky_missed": 0.05846193886326245,
+   "window_as_sky": 0.0019607074232383045,
+   "building_as_sky": 0.003393772145058264,
+   "vegetation_as_sky": 0.057028817189091946,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.055221256179114185,
+   "pictures": 100,
+   "iou": 0.8967237055385586,
+   "sky_missed": 0.05878448882349907,
+   "window_as_sky": 0.0019506758968868526,
+   "building_as_sky": 0.0034042731358873315,
+   "vegetation_as_sky": 0.05619598664819043,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.05541593084732691,
+   "pictures": 100,
+   "iou": 0.8969839253340248,
+   "sky_missed": 0.05800829262427709,
+   "window_as_sky": 0.0019752987342949615,
+   "building_as_sky": 0.0034235249524072883,
+   "vegetation_as_sky": 0.056940782470261575,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.05573910971482595,
+   "pictures": 100,
+   "iou": 0.8948027447270059,
+   "sky_missed": 0.05402470404351145,
+   "window_as_sky": 0.002018160710523892,
+   "building_as_sky": 0.003800348969465744,
+   "vegetation_as_sky": 0.06564111744420846,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.05614435486495495,
+   "pictures": 100,
+   "iou": 0.8941131943237209,
+   "sky_missed": 0.05379848449804614,
+   "window_as_sky": 0.002117564017097369,
+   "building_as_sky": 0.0040078781664273765,
+   "vegetation_as_sky": 0.06609528819030823,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.056410038843750954,
+   "pictures": 100,
+   "iou": 0.8948930177916957,
+   "sky_missed": 0.053971830958712164,
+   "window_as_sky": 0.002023632452170138,
+   "building_as_sky": 0.0037870881028418575,
+   "vegetation_as_sky": 0.0656389073675851,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.05650566021601359,
+   "pictures": 100,
+   "iou": 0.8950854950184517,
+   "sky_missed": 0.053641072391703126,
+   "window_as_sky": 0.0020500792034603295,
+   "building_as_sky": 0.0038205431825985656,
+   "vegetation_as_sky": 0.06566211317213035,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.05716069911917051,
+   "pictures": 100,
+   "iou": 0.8951382225289317,
+   "sky_missed": 0.05362055087477191,
+   "window_as_sky": 0.0020409596340499186,
+   "building_as_sky": 0.003806272605318038,
+   "vegetation_as_sky": 0.06568384559226002,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.057611621295412384,
+   "pictures": 100,
+   "iou": 0.8954580080881358,
+   "sky_missed": 0.05864808109330921,
+   "window_as_sky": 0.0020373118062857543,
+   "building_as_sky": 0.003591608119716142,
+   "vegetation_as_sky": 0.05733233437869958,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.05765731632709503,
+   "pictures": 100,
+   "iou": 0.8938410327456724,
+   "sky_missed": 0.05387501768471903,
+   "window_as_sky": 0.00203366397852159,
+   "building_as_sky": 0.004089126217265097,
+   "vegetation_as_sky": 0.06604556146628271,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.05823655426502228,
+   "pictures": 100,
+   "iou": 0.8939900012044543,
+   "sky_missed": 0.053835181798911336,
+   "window_as_sky": 0.0021266835865077793,
+   "building_as_sky": 0.004027264611034885,
+   "vegetation_as_sky": 0.06614538326043765,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.05874887791772684,
+   "pictures": 100,
+   "iou": 0.89499225858938,
+   "sky_missed": 0.05392547647340873,
+   "window_as_sky": 0.002030016150757426,
+   "building_as_sky": 0.003768172856540781,
+   "vegetation_as_sky": 0.06564001240589679,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.05879239241282145,
+   "pictures": 100,
+   "iou": 0.8954165456284439,
+   "sky_missed": 0.058603899474504284,
+   "window_as_sky": 0.0019625313371203867,
+   "building_as_sky": 0.003631256091500249,
+   "vegetation_as_sky": 0.05752092758389267,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.05948915394643942,
+   "pictures": 100,
+   "iou": 0.8954200882365372,
+   "sky_missed": 0.05880187175548779,
+   "window_as_sky": 0.00204187159099096,
+   "building_as_sky": 0.0036095809694043535,
+   "vegetation_as_sky": 0.05703250065013087,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.059496824319163956,
+   "pictures": 100,
+   "iou": 0.8952437829579166,
+   "sky_missed": 0.05359713220250928,
+   "window_as_sky": 0.0020345759354626312,
+   "building_as_sky": 0.003784866739397247,
+   "vegetation_as_sky": 0.06565327286563692,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.060151759535074234,
+   "pictures": 100,
+   "iou": 0.8948730615846079,
+   "sky_missed": 0.054055365604102734,
+   "window_as_sky": 0.002083821610278849,
+   "building_as_sky": 0.0037908576892933176,
+   "vegetation_as_sky": 0.06548751711888517,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.06045943374435107,
+   "pictures": 100,
+   "iou": 0.8936698768566881,
+   "sky_missed": 0.05392306217729914,
+   "window_as_sky": 0.002028192236875344,
+   "building_as_sky": 0.004126552825604593,
+   "vegetation_as_sky": 0.06607024065524351,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.061239453653494515,
+   "pictures": 100,
+   "iou": 0.8959339085775769,
+   "sky_missed": 0.05876469159540065,
+   "window_as_sky": 0.002009953098054522,
+   "building_as_sky": 0.003430592927003776,
+   "vegetation_as_sky": 0.057280397578050694,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.061831144616007805,
+   "pictures": 100,
+   "iou": 0.8953609422937406,
+   "sky_missed": 0.05874320436002567,
+   "window_as_sky": 0.0019524998107689347,
+   "building_as_sky": 0.0036575085685729173,
+   "vegetation_as_sky": 0.057238406122206924,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.06250570776561896,
+   "pictures": 100,
+   "iou": 0.8935148173264738,
+   "sky_missed": 0.053961449485441015,
+   "window_as_sky": 0.002028192236875344,
+   "building_as_sky": 0.0041552286082532,
+   "vegetation_as_sky": 0.06612807099355468,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.06296161189675331,
+   "pictures": 100,
+   "iou": 0.8948006723014585,
+   "sky_missed": 0.054129725924277006,
+   "window_as_sky": 0.002081997696396767,
+   "building_as_sky": 0.003797656407714701,
+   "vegetation_as_sky": 0.06545473431563872,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.015,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.06368006331225236,
+   "pictures": 100,
+   "iou": 0.8952873556618454,
+   "sky_missed": 0.05890399648092204,
+   "window_as_sky": 0.001953411767709976,
+   "building_as_sky": 0.0036851746405648835,
+   "vegetation_as_sky": 0.056940782470261575,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.06424436283608277,
+   "pictures": 100,
+   "iou": 0.8959273407619888,
+   "sky_missed": 0.058924517997853254,
+   "window_as_sky": 0.0020017454855851525,
+   "building_as_sky": 0.003439882265044874,
+   "vegetation_as_sky": 0.056970250158572995,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.06497757757703464,
+   "pictures": 100,
+   "iou": 0.8947339571490237,
+   "sky_missed": 0.05419225619351453,
+   "window_as_sky": 0.0020902053088661366,
+   "building_as_sky": 0.0037997431430717593,
+   "vegetation_as_sky": 0.06545362927732705,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.1,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.06607875352104504,
+   "pictures": 100,
+   "iou": 0.895949152674855,
+   "sky_missed": 0.059099313036184986,
+   "window_as_sky": 0.002005393313349317,
+   "building_as_sky": 0.003437930157775368,
+   "vegetation_as_sky": 0.05664094874169288,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.06971518136560917,
+   "pictures": 100,
+   "iou": 0.8973516235173052,
+   "sky_missed": 0.05851191479273021,
+   "window_as_sky": 0.0019862422175874546,
+   "building_as_sky": 0.0033433539262699855,
+   "vegetation_as_sky": 0.05590388818780347,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.069743978480498,
+   "pictures": 100,
+   "iou": 0.8972324350587059,
+   "sky_missed": 0.058375507062540355,
+   "window_as_sky": 0.0019853302606464133,
+   "building_as_sky": 0.003345709917802148,
+   "vegetation_as_sky": 0.056335958167669675,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.07025465928018093,
+   "pictures": 100,
+   "iou": 0.8970728727639361,
+   "sky_missed": 0.05827700378127054,
+   "window_as_sky": 0.0019825943898232903,
+   "building_as_sky": 0.003343825124576418,
+   "vegetation_as_sky": 0.05680523110402904,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.07142805183927219,
+   "pictures": 100,
+   "iou": 0.89688047159243,
+   "sky_missed": 0.05924875796536644,
+   "window_as_sky": 0.001953411767709976,
+   "building_as_sky": 0.00326802951128456,
+   "vegetation_as_sky": 0.05591530691702415,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.07144577366610368,
+   "pictures": 100,
+   "iou": 0.8967473363095306,
+   "sky_missed": 0.05907686008236612,
+   "window_as_sky": 0.00195705959547414,
+   "building_as_sky": 0.0032734819488304217,
+   "vegetation_as_sky": 0.05642067777156501,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.07162987316648166,
+   "pictures": 100,
+   "iou": 0.896966049371346,
+   "sky_missed": 0.05945155883856901,
+   "window_as_sky": 0.0019479400260637293,
+   "building_as_sky": 0.0032593459996374465,
+   "vegetation_as_sky": 0.05546739805469056,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.07180808484554291,
+   "pictures": 100,
+   "iou": 0.8959013028887657,
+   "sky_missed": 0.054138175960660506,
+   "window_as_sky": 0.0020373118062857543,
+   "building_as_sky": 0.0036225725798531357,
+   "vegetation_as_sky": 0.06443515230006358,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.07243532004455726,
+   "pictures": 100,
+   "iou": 0.895877665351855,
+   "sky_missed": 0.05410365152629382,
+   "window_as_sky": 0.0020409596340499186,
+   "building_as_sky": 0.0036259382820419393,
+   "vegetation_as_sky": 0.06451655678902388,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.07251067583759625,
+   "pictures": 100,
+   "iou": 0.8957589803118805,
+   "sky_missed": 0.054888780621121125,
+   "window_as_sky": 0.0020117770119366042,
+   "building_as_sky": 0.003555797048427271,
+   "vegetation_as_sky": 0.0637883365416279,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.07317234016954899,
+   "pictures": 100,
+   "iou": 0.8957610707101399,
+   "sky_missed": 0.05479293306557176,
+   "window_as_sky": 0.002021808538288056,
+   "building_as_sky": 0.003561922626410894,
+   "vegetation_as_sky": 0.0639102591020164,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.003,
+    "rule": true
+   },
+   "branch_error": 0.07459571709235509,
+   "pictures": 100,
+   "iou": 0.8959053460865462,
+   "sky_missed": 0.054113791569953995,
+   "window_as_sky": 0.002032752021580549,
+   "building_as_sky": 0.0036196780759707643,
+   "vegetation_as_sky": 0.06448708910071245,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.001,
+    "rule": true
+   },
+   "branch_error": 0.07539306581020355,
+   "pictures": 100,
+   "iou": 0.8957921888470148,
+   "sky_missed": 0.054728954218668635,
+   "window_as_sky": 0.0020199846244059743,
+   "building_as_sky": 0.0035632015932426393,
+   "vegetation_as_sky": 0.06395703905721078,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.07577297588189442,
+   "pictures": 100,
+   "iou": 0.8947743502114321,
+   "sky_missed": 0.05424223212298229,
+   "window_as_sky": 0.0020126889688776455,
+   "building_as_sky": 0.0037786065333260724,
+   "vegetation_as_sky": 0.06544257889421026,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.07647025895615418,
+   "pictures": 100,
+   "iou": 0.8960936971963579,
+   "sky_missed": 0.058939728063343355,
+   "window_as_sky": 0.001941556327476442,
+   "building_as_sky": 0.003393637516970712,
+   "vegetation_as_sky": 0.05712458717610406,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.07834200995663802,
+   "pictures": 100,
+   "iou": 0.8946846810219321,
+   "sky_missed": 0.054307418117940265,
+   "window_as_sky": 0.002006305270290358,
+   "building_as_sky": 0.0037907903752495416,
+   "vegetation_as_sky": 0.06542895008836623,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.07927265328665574,
+   "pictures": 100,
+   "iou": 0.8961089875301446,
+   "sky_missed": 0.05909545016240969,
+   "window_as_sky": 0.0019315248011249901,
+   "building_as_sky": 0.003398484128122589,
+   "vegetation_as_sky": 0.05680965125727576,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.08018175140023232,
+   "pictures": 100,
+   "iou": 0.894603901566204,
+   "sky_missed": 0.05435932548429567,
+   "window_as_sky": 0.0020035693994672346,
+   "building_as_sky": 0.0037982622341086857,
+   "vegetation_as_sky": 0.0654462623552492,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.005,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.08099821706612904,
+   "pictures": 100,
+   "iou": 0.8961197319613567,
+   "sky_missed": 0.05927217663762907,
+   "window_as_sky": 0.0019324367580660312,
+   "building_as_sky": 0.003399291896647902,
+   "vegetation_as_sky": 0.05648440164753846,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.09162925059596698,
+   "pictures": 100,
+   "iou": 0.8956920901691323,
+   "sky_missed": 0.05542234006133273,
+   "window_as_sky": 0.0019971857008799472,
+   "building_as_sky": 0.0035129180025419127,
+   "vegetation_as_sky": 0.06324023753903547,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.0,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.09204016129175822,
+   "pictures": 100,
+   "iou": 0.896347343199008,
+   "sky_missed": 0.05990448078872157,
+   "window_as_sky": 0.001929700887242908,
+   "building_as_sky": 0.003217274722277401,
+   "vegetation_as_sky": 0.056049753244945,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.09406905248761177,
+   "pictures": 100,
+   "iou": 0.8956858515989733,
+   "sky_missed": 0.05555174633280491,
+   "window_as_sky": 0.00199080200229266,
+   "building_as_sky": 0.003503561350457039,
+   "vegetation_as_sky": 0.06308479548319273,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.05,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.09464051946997643,
+   "pictures": 100,
+   "iou": 0.8963984116768691,
+   "sky_missed": 0.060112351683754284,
+   "window_as_sky": 0.0019196693608914562,
+   "building_as_sky": 0.0032065717893170055,
+   "vegetation_as_sky": 0.05566740998910432,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": true,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.09574246158202489,
+   "pictures": 100,
+   "iou": 0.8956888906088881,
+   "sky_missed": 0.05567028827178411,
+   "window_as_sky": 0.0019871541745284955,
+   "building_as_sky": 0.0034903004838331524,
+   "vegetation_as_sky": 0.06295145419358356,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  },
+  {
+   "settings": {
+    "agree": 0.3,
+    "grow": 0.0,
+    "position": false,
+    "levels": 0.1,
+    "guided": 0.0,
+    "rule": true
+   },
+   "branch_error": 0.09625761831800143,
+   "pictures": 100,
+   "iou": 0.8964434002049426,
+   "sky_missed": 0.06033398406661139,
+   "window_as_sky": 0.0019196693608914562,
+   "building_as_sky": 0.0031953976580501773,
+   "vegetation_as_sky": 0.05527106958131572,
+   "pictures_with_windows": 98,
+   "pictures_with_visible_window_error": 1,
+   "allowed": true
+  }
+ ]
+}

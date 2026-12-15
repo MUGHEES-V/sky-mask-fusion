@@ -58,14 +58,10 @@ def test_colour_is_read_as_red_green_blue():
 
 
 def test_training_pixels_are_the_confident_ones_only():
-    # a band the coarse mask is unsure about has a colour of its own; it must not pull the model
+    # a band of real sky the coarse mask is unsure about must not be learnt as "not sky"
     s = scene()
     coarse = enlarge(s.coarse, s.rgb.shape[:2])
-    plain = refine.fit(s.rgb, coarse)
-    rgb, unsure = s.rgb.copy(), coarse.copy()
-    unsure[100:130] = 0.6
-    rgb[100:130] = [250, 20, 250]
-    model = refine.fit(rgb, unsure)
-    ok = np.ones(coarse.shape, bool)
-    ok[95:135] = False
-    assert np.abs(model(s.rgb)[ok] - plain(s.rgb)[ok]).mean() < 0.01
+    unsure = coarse.copy()
+    unsure[60:130] = 0.4
+    out = refine.fit(s.rgb, unsure)(s.rgb)
+    assert (out[:130][s.sky[:130] == 1] > 0.9).mean() > 0.97

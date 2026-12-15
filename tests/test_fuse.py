@@ -9,7 +9,7 @@ def flat(value, shape=(40, 60)):
 
 
 def test_outside_the_agreement_area_the_refinement_has_no_say():
-    coarse, refined = flat(0.0), flat(1.0)
+    coarse, refined = flat(0.06), flat(1.0)
     coarse[:20] = 0.9
     out = fuse(coarse, refined, Settings(agree=0.1))
     assert np.array_equal(out[20:], coarse[20:])

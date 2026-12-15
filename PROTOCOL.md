@@ -58,3 +58,7 @@ window-labelled pixels are called sky; that count is reported without a pass mar
 not measured at all.
 
 The run is made once. Whatever it shows is reported, and no setting is changed afterwards.
+
+## After the held-out run
+
+Nothing was changed. The run was made once, on 15 December 2026. Marks 3 and 5 were missed; the README says why.

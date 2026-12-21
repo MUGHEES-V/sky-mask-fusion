@@ -6,10 +6,9 @@ It runs the package on the CPU with the frozen settings, on the photos of tools/
 own but a red tint. The first photo is `grey-b`, as in the first row of media/replaced.jpg: the photo, its joined
 sky mask as a red tint (the mask the package returns, soft edges included), then the same photo with the new sky
 (the top 28 per cent of `sky-a`, as in the README). Then the photo that media/rule.jpg shows, chosen by the rule in
-tools/demo.py (the photo where the rule stops the most): the colour model's mask when it is trusted everywhere, the
-joined mask, and a still close view of the part of the joined mask where a roof window is partly called sky (the
-view is a fixed window of 600 by 450 photo pixels, picked by hand for this clip). The timing is for reading, not the
-speed of the tool. Needs Pillow and ffmpeg, which the package does not.
+tools/demo.py (the photo where the rule stops the most): the colour model's mask when it is trusted everywhere,
+then the joined mask. The timing is for reading, not the speed of the tool. Needs Pillow and ffmpeg, which the
+package does not.
 """
 from __future__ import annotations
 
@@ -42,10 +41,8 @@ SCENES = [(0.0, 1.4, "A photo with a grey sky", CREDIT_A),
           (1.4, 3.2, "The joined sky mask, in red", CREDIT_A),
           (3.2, 4.8, "The sky replaced", CREDIT_SKY),
           (4.8, 6.4, "Colour model alone: windows marked sky", CREDIT_B),
-          (6.4, 8.0, "Joined mask: windows left alone", CREDIT_B),
-          (8.0, 9.8, "Miss: part of a roof window is sky", CREDIT_B)]
-END, TINT_LEN, TINT = 9.8, 0.3, (255, 40, 30)
-CLOSE = (2300, 375, 600, 450)  # x, y, width, height in photo pixels, around the roof window
+          (6.4, 8.6, "Joined mask: windows left alone", CREDIT_B)]
+END, TINT_LEN, TINT = 8.6, 0.3, (255, 40, 30)
 DARK = (17, 20, 24)
 
 
@@ -71,11 +68,8 @@ def compute(model_path: str, root: Path) -> dict:
             best = (wrong, name, rgb, free, fused)
     _, name, rgb, free, fused = best
     print("the rule photo is", name)
-    x, y, w, h = CLOSE
     return {"grey": grey, "grey_mask": joined.alpha, "grey_new": replace_sky(grey, joined.alpha, sky),
-            "rule": rgb, "free": free.alpha, "fused": fused.alpha,
-            "close": np.ascontiguousarray(rgb[y:y + h, x:x + w]),
-            "close_mask": np.ascontiguousarray(fused.alpha[y:y + h, x:x + w])}
+            "rule": rgb, "free": free.alpha, "fused": fused.alpha}
 
 
 def fit(a: np.ndarray, width: int, height: int) -> np.ndarray:
@@ -109,10 +103,8 @@ def picture(t: float, s: dict, width: int, area: int) -> np.ndarray:
         img = s["grey_new"]
     elif t < SCENES[4][0]:
         img = tinted(s["rule"], s["free"], ramp(SCENES[3][0]))
-    elif t < SCENES[5][0]:
-        img = tinted(s["rule"], s["fused"], 1.0)
     else:
-        img = tinted(s["close"], s["close_mask"], 1.0)
+        img = tinted(s["rule"], s["fused"], 1.0)
     out = np.empty((area, width, 3), np.uint8)
     out[:] = DARK
     top = (area - img.shape[0]) // 2

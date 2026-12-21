@@ -2,9 +2,9 @@
 
 Put a new sky behind a photo of a house, with a mask that keeps the branches and leaves the windows alone.
 
-![A grey-sky photo of a castellated house, its sky mask as a red tint, and the same photo with a blue sky; then a house under a dark sky where the colour model alone tints windows red, the joined mask does not, and a close view of a roof window that is partly tinted](media/clip.gif)
+![A grey-sky photo of a castellated house, its sky mask as a red tint, and the same photo with a blue sky; then a house under a dark sky where the colour model alone tints windows red, and the joined mask does not](media/clip.gif)
 
-Made by [`tools/clip.py`](tools/clip.py) from the package's own masks and replaced skies on the photos of the pictures below (`grey-b`, and the house of the rule picture), with the frozen settings. Red is the sky mask. The last view is a fixed close window on a roof window, picked by hand for the clip. The pace is set for reading, not the speed of the tool.
+Made by [`tools/clip.py`](tools/clip.py) from the package's own masks and replaced skies on the photos of the pictures below (`grey-b`, and the house of the rule picture), with the frozen settings. Red is the sky mask. The pace is set for reading, not the speed of the tool.
 
 ![Two grey-sky photos of a castellated house, the sky mask of each, and the same photos with a blue sky](media/replaced.jpg)
 

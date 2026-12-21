@@ -2,6 +2,10 @@
 
 Put a new sky behind a photo of a house, with a mask that keeps the branches and leaves the windows alone.
 
+![A grey-sky photo of a castellated house, its sky mask as a red tint, and the same photo with a blue sky; then a house under a dark sky where the colour model alone tints windows red, the joined mask does not, and a close view of a roof window that is partly tinted](media/clip.gif)
+
+Made by [`tools/clip.py`](tools/clip.py) from the package's own masks and replaced skies on the photos of the pictures below (`grey-b`, and the house of the rule picture), with the frozen settings. Red is the sky mask. The last view is a fixed close window on a roof window, picked by hand for the clip. The pace is set for reading, not the speed of the tool.
+
 ![Two grey-sky photos of a castellated house, the sky mask of each, and the same photos with a blue sky](media/replaced.jpg)
 
 A sky network sees the whole photo but answers at 320 x 320 pixels, so thin things are lost. A colour model fitted to
@@ -119,6 +123,8 @@ python tools/mutants.py      # breaks the code in 41 ways and checks that the te
 
 The tests use a drawn house with a known mask and a stand-in network, so they need no download.
 
+The clip is made with `python tools/clip.py --model weights/skyseg.onnx --photos photos --out media/clip.gif` (needs Pillow and ffmpeg).
+
 To repeat the measurements: `tools/fetch_model.py`, `tools/fetch_photos.py`, then `tools/tune.py`, `tools/evaluate.py`
 and `tools/tables.py`. LabelMeFacade has to be fetched from its authors; it is for research use and none of its
 pictures are here.
@@ -154,5 +160,7 @@ has no code, pictures or figures from that work, and its colour model is this re
   [Vintage House in a City](https://commons.wikimedia.org/wiki/File%3AVintage_House_in_a_City_%28Unsplash%29.jpg) (`plate-b`) by Jamie Whiffen, CC0;
   the new sky from [A dip in the road in Färlev](https://commons.wikimedia.org/wiki/File%3AA_dip_in_the_road_in_F%C3%A4rlev.jpg) (`sky-a`) by W.carter, CC0.
   `media/replaced.jpg` and `media/branches.jpg` are changed from the Arbury Hall photos and are under CC BY-SA 2.0.
+  `media/clip.gif` is made from the Arbury Hall photo `grey-b` (changes: scaled, recompressed as GIF, mask tint, new sky and captions added),
+  under CC BY-SA 2.0, and from `plate-b` by Jamie Whiffen, CC0, with the same changes.
 
 The code is under the [MIT licence](LICENSE).
